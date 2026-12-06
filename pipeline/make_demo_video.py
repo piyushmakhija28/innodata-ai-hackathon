@@ -70,21 +70,21 @@ def add(sec, title, lines, accent=None):
     SCENES.append((sec, frame(lines, title, accent)))
 
 
-add(4, "Coding Task Factory", [
+add(5, "Coding Task Factory", [
     ("Innodata AI Hackathon — Evaluation Task Generation", GREY, 42, False),
     ("", FG, 20, False),
     ("One reusable strategy. Validated Harbor v0.25.x task packages.", FG, 44, True),
     ("Chart-Understanding Benchmark with model-independent ground truth.", GREY, 38, False),
 ], accent="github.com/piyushmakhija28/innodata-ai-hackathon")
 
-add(5, "The problem", bullets([
+add(6, "The problem", bullets([
     ("AI coding systems need a steady supply of realistic feature tasks", FG, False),
     ("Hand-written tasks: don't scale, leak, no reference implementation", RED, False),
     ("Missing: tests that detect the missing feature AND protect", GREY, False),
     ("      existing behaviour", GREY, False),
 ], 42), accent="So we automated task creation itself")
 
-add(6, "Coding Task Factory — one cycle per task", [
+add(7, "Coding Task Factory — one cycle per task", [
     ("feature spec (3 files)", GOLD, 40, True),
     ("   spec.py        anchor-based edits  = reference implementation", FG, 36, False),
     ("   instruction.md agent-facing requirements", FG, 36, False),
@@ -96,7 +96,7 @@ add(6, "Coding Task Factory — one cycle per task", [
     ("+ VALIDATION GATE: reference PASSES, pristine baseline FAILS", GREEN, 40, True),
 ], accent="broken specs are rejected before they ship")
 
-add(5, "Every package conforms to Harbor v0.25.x", bullets([
+add(6, "Every package conforms to Harbor v0.25.x", bullets([
     ("task.toml            (official JSON schema - validated 5/5)", FG, False),
     ("instruction.md       (agent-facing requirements)", FG, False),
     ("environment/Dockerfile + repo snapshot (offline, LF-canonical)", FG, False),
@@ -104,7 +104,7 @@ add(5, "Every package conforms to Harbor v0.25.x", bullets([
     ("tests/test.sh        (verifier -> /logs/verifier/reward.txt)", FG, False),
 ], 40), accent="5 task packages on pallets/click @ 8.1.8")
 
-add(5, "Generated tasks", bullets([
+add(6, "Generated tasks", bullets([
     ("click-format-size        click.format_size()          easy", FG, False),
     ("click-truncate           click.truncate()             easy", FG, False),
     ("click-bytesize-type      ByteSize param type          medium", FG, False),
@@ -112,7 +112,7 @@ add(5, "Generated tasks", bullets([
     ("click-hidden-arguments   hidden=True for arguments    medium", FG, False),
 ], 42), accent="each identifies its starting repo version in 3 places")
 
-add(5, "Evidence: official Harbor CLI v0.25.0", [
+add(7, "Evidence: official Harbor CLI v0.25.0", [
     ("$ harbor run -p tasks/click-format-size -a nop    -e docker --yes", GREY, 34, False),
     ("  Mean: 0.000            <- feature tests detect the gap", RED, 38, True),
     ("", FG, 14, False),
@@ -122,7 +122,7 @@ add(5, "Evidence: official Harbor CLI v0.25.0", [
     ("5 tasks x 2 agents = 10/10 trials PASS", GOLD, 42, True),
 ], accent="docker executor, built-in agents, zero modifications")
 
-add(5, "Evidence: deeper than demos", bullets([
+add(7, "Evidence: deeper than demos", bullets([
     ("Mutation testing: 3 subtly-wrong implementations -> 3/3 caught", GREEN, False),
     ("Full upstream click suite with reference applied: 628 passed, 0 failures", GREEN, False),
     ("Official Harbor JSON Schema: 5/5 task.toml valid", GREEN, False),
@@ -131,7 +131,7 @@ add(5, "Evidence: deeper than demos", bullets([
     ("Determinism: regeneration is byte-identical (37/37 files)", GREEN, False),
 ], 40), accent="production-grade validation, not smoke tests")
 
-add(5, "Challenge 2: Chart-Understanding Benchmark", [
+add(7, "Challenge 2: Chart-Understanding Benchmark", [
     ("Application: analyst agents reading business dashboards", FG, 40, False),
     ("Wrong readings -> wrong decisions. Hard ground truth.", GREY, 36, False),
     ("", FG, 16, False),
@@ -142,7 +142,7 @@ add(5, "Challenge 2: Chart-Understanding Benchmark", [
     ("runs. Independently re-verified: 0 problems.", GREEN, 38, True),
 ], accent="model-independent, auditable answers")
 
-add(6, "The fairness audit (our differentiator)", [
+add(8, "The fairness audit (our differentiator)", [
     ("1. First pass: count_above scored 78% / 81% - 'models can't count'", RED, 38, True),
     ("2. Margin audit: 10 of 32 items had values within 2% of threshold", GOLD, 38, True),
     ("   - visually ambiguous for ANY reader", GREY, 34, False),
@@ -152,7 +152,7 @@ add(6, "The fairness audit (our differentiator)", [
     ("count_above: 78% -> 94%   and   81% -> 91%", GREEN, 44, True),
 ], accent="audit item margins BEFORE claiming model weakness")
 
-add(5, "Evaluation results (full dataset, 249/249 each)", [
+add(8, "Evaluation results (full dataset, 249/249 each)", [
     ("                          read  max  avg  trend count | overall", GREY, 34, True),
     ("gemini-3.1-flash-lite     100%  100% 100%  96%   91%  |  98.0%", GREEN, 38, True),
     ("gemini-3.5-flash-lite     100%  100%  95%  92%   94%  |  96.4%", FG, 38, True),
@@ -161,14 +161,14 @@ add(5, "Evaluation results (full dataset, 249/249 each)", [
     ("chance floor: 16.3%  |  extension pack (pie/stacked): 95.8% both", GREY, 34, False),
 ], accent="0 API errors across 500+ graded questions")
 
-add(5, "Robust findings", bullets([
+add(6, "Robust findings", bullets([
     ("Trend-direction flips on small changes - BOTH model generations", GOLD, False),
     ("Residual off-by-one counting on well-separated items", FG, False),
     ("Verbosity breaks strict machine-readable extraction", FG, False),
     ("  (older model 3 fails, newer model 0)", GREY, False),
 ], 40), accent="single-value benchmarks would have found none of this")
 
-add(4, "Everything is reproducible", bullets([
+add(6, "Everything is reproducible", bullets([
     ("python pipeline/generate_tasks.py      # tasks + validation gate", FG, False),
     ("python pipeline/validate_tasks.py      # docker trials", FG, False),
     ("harbor run -p tasks/<id> -a oracle -e docker --yes", FG, False),
@@ -176,7 +176,7 @@ add(4, "Everything is reproducible", bullets([
     ("python pipeline/visual/eval_model.py --model <any> ...", FG, False),
 ], 38), accent="seeded, pinned, byte-identical")
 
-add(4, "Thank you", [
+add(5, "Thank you", [
     ("Two challenges. Two validated pipelines. Real evidence for every claim.", FG, 42, True),
     ("", FG, 16, False),
     ("github.com/piyushmakhija28/innodata-ai-hackathon", ACCENT, 40, True),
