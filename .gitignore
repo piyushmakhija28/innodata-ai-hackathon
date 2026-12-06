@@ -1,0 +1,16 @@
+# Secrets — NEVER commit
+.secrets/
+
+# Local tooling & scratch
+.venv/
+.venv-harbor/
+.venv-validate/
+.pipeline-scratch/
+jobs/
+submission/
+submission.zip
+__pycache__/
+*.pyc
+
+# Cloned baseline repo (re-clonable from GitHub; task packages bundle their own snapshots)
+repos/

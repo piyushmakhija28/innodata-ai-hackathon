@@ -1,0 +1,51 @@
+[
+  {
+    "qid": "chart-031-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Budget' for 'Oct'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 1524.3,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "k$"
+  },
+  {
+    "qid": "chart-031-q2",
+    "type": "max_series",
+    "question": "In 'Oct', which series has the highest value? Reply with the series name only.",
+    "answer": "Budget",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-031-q3",
+    "type": "compare_trend",
+    "question": "Did 'Budget' increase or decrease from 'Oct' to 'Aug'? Reply with exactly one word: increase or decrease.",
+    "answer": "decrease",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-031-q4",
+    "type": "average",
+    "question": "What is the average value of 'Budget' across all 4 categories shown? Reply with the number only.",
+    "answer": 1345.55,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  },
+  {
+    "qid": "chart-031-q5",
+    "type": "count_above",
+    "question": "For how many categories is 'Budget' strictly above 1303.9? Reply with the number only.",
+    "answer": 2,
+    "check": {
+      "kind": "integer"
+    },
+    "threshold_min_gap_pct": 5.25
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "qid": "chart-055-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Visitors' for 'Feb'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 115.0,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "$"
+  },
+  {
+    "qid": "chart-055-q2",
+    "type": "max_series",
+    "question": "In 'Feb', which series has the highest value? Reply with the series name only.",
+    "answer": "Signups",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-055-q3",
+    "type": "compare_trend",
+    "question": "Did 'Visitors' increase or decrease from 'Feb' to 'May'? Reply with exactly one word: increase or decrease.",
+    "answer": "increase",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-055-q4",
+    "type": "average",
+    "question": "What is the average value of 'Visitors' across all 4 categories shown? Reply with the number only.",
+    "answer": 120.6,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

@@ -1,0 +1,239 @@
+{
+  "summary": {
+    "model": "gemini-3.5-flash-lite",
+    "n_questions": 32,
+    "overall_accuracy": 0.9375,
+    "by_type": {
+      "count_above": {
+        "n": 32,
+        "accuracy": 0.9375
+      }
+    }
+  },
+  "records": [
+    {
+      "qid": "chart-002-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-004-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 4,
+      "raw": "4"
+    },
+    {
+      "qid": "chart-005-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 5,
+      "raw": "5"
+    },
+    {
+      "qid": "chart-006-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-007-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 4,
+      "raw": "4"
+    },
+    {
+      "qid": "chart-008-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-009-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-012-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-013-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-014-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-015-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-016-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-018-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-020-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-024-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-026-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 5,
+      "raw": "To determine for how many categories 'Expenses' is strictly above 86.7, let's look at the blue bars for each category (month) from left to right:\n\n1. **May**: ~122 (above 86.7)\n2. **Sep**: ~114 (above 86.7)\n3. **Feb**: ~113 (above 86.7)\n4. **Oct**: ~111 (above 86.7)\n5. **Jan**: ~92 (above 86.7)\n6. *"
+    },
+    {
+      "qid": "chart-028-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-030-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-031-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-035-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-037-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-038-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-039-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-042-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-046-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-048-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 4,
+      "raw": "4"
+    },
+    {
+      "qid": "chart-049-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-050-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 4,
+      "raw": "4"
+    },
+    {
+      "qid": "chart-051-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 5,
+      "raw": "To find the number of categories (months) where the 'Visitors' line (blue) is strictly above 340.8, let's examine the value of each point on the 'Visitors' series:\n\n1. **May**: ~499 (above 340.8)\n2. **Aug**: ~378 (above 340.8)\n3. **Dec**: ~382 (above 340.8)\n4. **Nov**: ~358 (above 340.8)\n5. **Sep**:"
+    },
+    {
+      "qid": "chart-052-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-057-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-059-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 4,
+      "raw": "4"
+    }
+  ]
+}

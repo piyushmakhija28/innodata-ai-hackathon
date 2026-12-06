@@ -1,0 +1,17 @@
+{
+  "task_id": "click-hidden-arguments",
+  "title": "Support hidden=True for click.Argument (hide from usage and help)",
+  "repository": "pallets/click",
+  "baseline_version": "click 8.1.8",
+  "baseline_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "harbor_schema": "task interface v0.25.x (task.toml / instruction.md / environment / solution / tests)",
+  "validation": {
+    "reference_implementation_passes_tests": true,
+    "baseline_fails_feature_tests": true,
+    "regression_suite": [
+      "tests/test_arguments.py",
+      "tests/test_basic.py",
+      "tests/test_formatting.py"
+    ]
+  }
+}

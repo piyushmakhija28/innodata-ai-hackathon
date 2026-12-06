@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "model": "gemini-3.1-flash-lite",
+    "n_questions": 24,
+    "overall_accuracy": 0.9583,
+    "by_type": {
+      "largest_slice": {
+        "n": 6,
+        "accuracy": 1.0
+      },
+      "share_value": {
+        "n": 6,
+        "accuracy": 0.8333
+      },
+      "segment_value": {
+        "n": 6,
+        "accuracy": 1.0
+      },
+      "stack_total": {
+        "n": 6,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "records": [
+    {
+      "qid": "chartx-001-q1",
+      "type": "largest_slice",
+      "correct": true,
+      "expected": "Partners",
+      "raw": "Partners"
+    },
+    {
+      "qid": "chartx-001-q2",
+      "type": "share_value",
+      "correct": true,
+      "expected": 35,
+      "raw": "35"
+    },
+    {
+      "qid": "chartx-002-q1",
+      "type": "largest_slice",
+      "correct": true,
+      "expected": "Retail",
+      "raw": "Retail"
+    },
+    {
+      "qid": "chartx-002-q2",
+      "type": "share_value",
+      "correct": true,
+      "expected": 32,
+      "raw": "30"
+    },
+    {
+      "qid": "chartx-003-q1",
+      "type": "largest_slice",
+      "correct": true,
+      "expected": "Partners",
+      "raw": "Partners"
+    },
+    {
+      "qid": "chartx-003-q2",
+      "type": "share_value",
+      "correct": false,
+      "expected": 28,
+      "raw": "25"
+    },
+    {
+      "qid": "chartx-004-q1",
+      "type": "largest_slice",
+      "correct": true,
+      "expected": "Wholesale",
+      "raw": "Wholesale"
+    },
+    {
+      "qid": "chartx-004-q2",
+      "type": "share_value",
+      "correct": true,
+      "expected": 25,
+      "raw": "25"
+    },
+    {
+      "qid": "chartx-005-q1",
+      "type": "largest_slice",
+      "correct": true,
+      "expected": "Retail",
+      "raw": "Retail"
+    },
+    {
+      "qid": "chartx-005-q2",
+      "type": "share_value",
+      "correct": true,
+      "expected": 19,
+      "raw": "20"
+    },
+    {
+      "qid": "chartx-006-q1",
+      "type": "largest_slice",
+      "correct": true,
+      "expected": "Resellers",
+      "raw": "Resellers"
+    },
+    {
+      "qid": "chartx-006-q2",
+      "type": "share_value",
+      "correct": true,
+      "expected": 23,
+      "raw": "25"
+    },
+    {
+      "qid": "chartx-007-q1",
+      "type": "segment_value",
+      "correct": true,
+      "expected": 56.3,
+      "raw": "56"
+    },
+    {
+      "qid": "chartx-007-q2",
+      "type": "stack_total",
+      "correct": true,
+      "expected": 130.2,
+      "raw": "130"
+    },
+    {
+      "qid": "chartx-008-q1",
+      "type": "segment_value",
+      "correct": true,
+      "expected": 44.9,
+      "raw": "45"
+    },
+    {
+      "qid": "chartx-008-q2",
+      "type": "stack_total",
+      "correct": true,
+      "expected": 67.6,
+      "raw": "67"
+    },
+    {
+      "qid": "chartx-009-q1",
+      "type": "segment_value",
+      "correct": true,
+      "expected": 24.6,
+      "raw": "25"
+    },
+    {
+      "qid": "chartx-009-q2",
+      "type": "stack_total",
+      "correct": true,
+      "expected": 60.1,
+      "raw": "60"
+    },
+    {
+      "qid": "chartx-010-q1",
+      "type": "segment_value",
+      "correct": true,
+      "expected": 152.7,
+      "raw": "150"
+    },
+    {
+      "qid": "chartx-010-q2",
+      "type": "stack_total",
+      "correct": true,
+      "expected": 380.8,
+      "raw": "380"
+    },
+    {
+      "qid": "chartx-011-q1",
+      "type": "segment_value",
+      "correct": true,
+      "expected": 143.2,
+      "raw": "143"
+    },
+    {
+      "qid": "chartx-011-q2",
+      "type": "stack_total",
+      "correct": true,
+      "expected": 208.0,
+      "raw": "208"
+    },
+    {
+      "qid": "chartx-012-q1",
+      "type": "segment_value",
+      "correct": true,
+      "expected": 75.2,
+      "raw": "75"
+    },
+    {
+      "qid": "chartx-012-q2",
+      "type": "stack_total",
+      "correct": true,
+      "expected": 255.4,
+      "raw": "255"
+    }
+  ]
+}

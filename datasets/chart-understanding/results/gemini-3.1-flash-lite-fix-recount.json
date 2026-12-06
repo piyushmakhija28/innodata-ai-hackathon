@@ -1,0 +1,239 @@
+{
+  "summary": {
+    "model": "gemini-3.1-flash-lite",
+    "n_questions": 32,
+    "overall_accuracy": 0.9062,
+    "by_type": {
+      "count_above": {
+        "n": 32,
+        "accuracy": 0.9062
+      }
+    }
+  },
+  "records": [
+    {
+      "qid": "chart-002-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-004-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 4,
+      "raw": "4"
+    },
+    {
+      "qid": "chart-005-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 5,
+      "raw": "5"
+    },
+    {
+      "qid": "chart-006-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-007-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 4,
+      "raw": "4"
+    },
+    {
+      "qid": "chart-008-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-009-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-012-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-013-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-014-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-015-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-016-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-018-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-020-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-024-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-026-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 5,
+      "raw": "4"
+    },
+    {
+      "qid": "chart-028-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-030-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-031-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-035-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-037-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-038-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-039-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-042-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-046-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-048-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 4,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-049-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-050-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 4,
+      "raw": "4"
+    },
+    {
+      "qid": "chart-051-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 5,
+      "raw": "5"
+    },
+    {
+      "qid": "chart-052-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-057-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-059-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 4,
+      "raw": "3"
+    }
+  ]
+}

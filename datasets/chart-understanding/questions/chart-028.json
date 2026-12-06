@@ -1,0 +1,50 @@
+[
+  {
+    "qid": "chart-028-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Signups' for 'Dec'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 36.6,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "k$"
+  },
+  {
+    "qid": "chart-028-q2",
+    "type": "max_series",
+    "question": "In 'Dec', which series has the highest value? Reply with the series name only.",
+    "answer": "Signups",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-028-q3",
+    "type": "compare_trend",
+    "question": "Did 'Signups' increase or decrease from 'Dec' to 'Sep'? Reply with exactly one word: increase or decrease.",
+    "answer": "decrease",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-028-q4",
+    "type": "average",
+    "question": "What is the average value of 'Signups' across all 4 categories shown? Reply with the number only.",
+    "answer": 40.85,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  },
+  {
+    "qid": "chart-028-q5",
+    "type": "count_above",
+    "question": "For how many categories is 'Signups' strictly above 47.6 k$? Reply with the number only.",
+    "answer": 1,
+    "check": {
+      "kind": "integer"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "chart-045-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Signups' for 'May'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 610.1,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "$"
+  },
+  {
+    "qid": "chart-045-q3",
+    "type": "compare_trend",
+    "question": "Did 'Signups' increase or decrease from 'May' to 'Feb'? Reply with exactly one word: increase or decrease.",
+    "answer": "decrease",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-045-q4",
+    "type": "average",
+    "question": "What is the average value of 'Signups' across all 4 categories shown? Reply with the number only.",
+    "answer": 533.42,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

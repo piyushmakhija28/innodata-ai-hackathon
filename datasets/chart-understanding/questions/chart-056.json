@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "chart-056-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Profit' for 'Oct'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 856.2,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "k$"
+  },
+  {
+    "qid": "chart-056-q2",
+    "type": "max_series",
+    "question": "In 'Oct', which series has the highest value? Reply with the series name only.",
+    "answer": "Profit",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-056-q4",
+    "type": "average",
+    "question": "What is the average value of 'Profit' across all 4 categories shown? Reply with the number only.",
+    "answer": 843.38,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

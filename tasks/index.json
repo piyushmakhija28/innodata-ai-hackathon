@@ -1,0 +1,29 @@
+{
+  "pipeline": "spec-driven patch synthesis",
+  "baseline_repository": "https://github.com/pallets/click",
+  "baseline_version": "click 8.1.8",
+  "baseline_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "tasks": [
+    {
+      "id": "click-bytesize-type",
+      "path": "tasks/click-bytesize-type"
+    },
+    {
+      "id": "click-format-size",
+      "path": "tasks/click-format-size"
+    },
+    {
+      "id": "click-hidden-arguments",
+      "path": "tasks/click-hidden-arguments"
+    },
+    {
+      "id": "click-timespan-type",
+      "path": "tasks/click-timespan-type"
+    },
+    {
+      "id": "click-truncate",
+      "path": "tasks/click-truncate"
+    }
+  ],
+  "rejected_specs": []
+}

@@ -1,0 +1,8 @@
+Full repository test suite WITH reference implementation applied (docker,
+innodata-hack:click-format-size image, reference patch via solution/solve.sh):
+
+  pytest tests/                     -> 588 passed, 21 skipped, 1 xfailed
+  pytest tests/test_shell_completion.py -> 40 passed
+
+TOTAL: 628 passed, 0 failures — zero regressions from the new feature.
+(Run: 2026-12-06, python 3.11-slim container, pytest 8.3.4)

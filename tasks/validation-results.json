@@ -1,0 +1,32 @@
+[
+  {
+    "task": "click-bytesize-type",
+    "unsolved_reward": 0,
+    "solved_reward": 1,
+    "passed": true
+  },
+  {
+    "task": "click-format-size",
+    "unsolved_reward": 0,
+    "solved_reward": 1,
+    "passed": true
+  },
+  {
+    "task": "click-hidden-arguments",
+    "unsolved_reward": 0,
+    "solved_reward": 1,
+    "passed": true
+  },
+  {
+    "task": "click-timespan-type",
+    "unsolved_reward": 0,
+    "solved_reward": 1,
+    "passed": true
+  },
+  {
+    "task": "click-truncate",
+    "unsolved_reward": 0,
+    "solved_reward": 1,
+    "passed": true
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "chart-017-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Profit' for 'Dec'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 97.5,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "$"
+  },
+  {
+    "qid": "chart-017-q2",
+    "type": "max_series",
+    "question": "In 'Dec', which series has the highest value? Reply with the series name only.",
+    "answer": "Churn",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-017-q4",
+    "type": "average",
+    "question": "What is the average value of 'Profit' across all 5 categories shown? Reply with the number only.",
+    "answer": 105.56,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

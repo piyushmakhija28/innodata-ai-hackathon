@@ -1,0 +1,93 @@
+{
+  "tool": "harbor CLI v0.25.0 (official framework, docker executor)",
+  "command_nop": "harbor run -p tasks/<id> -a nop -e docker --yes",
+  "command_oracle": "harbor run -p tasks/<id> -a oracle -e docker --yes",
+  "trials": [
+    {
+      "job": "nop-click-bytesize-type",
+      "task": "click-bytesize-type",
+      "agent": "nop",
+      "reward": 0,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/nop-click-bytesize-type"
+    },
+    {
+      "job": "nop-click-hidden-arguments",
+      "task": "click-hidden-arguments",
+      "agent": "nop",
+      "reward": 0,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/nop-click-hidden-arguments"
+    },
+    {
+      "job": "nop-click-timespan-type",
+      "task": "click-timespan-type",
+      "agent": "nop",
+      "reward": 0,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/nop-click-timespan-type"
+    },
+    {
+      "job": "nop-click-truncate",
+      "task": "click-truncate",
+      "agent": "nop",
+      "reward": 0,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/nop-click-truncate"
+    },
+    {
+      "job": "nop-fmtsize",
+      "task": "click-format-size",
+      "agent": "nop",
+      "reward": 0,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/nop-fmtsize"
+    },
+    {
+      "job": "oracle-click-bytesize-type",
+      "task": "click-bytesize-type",
+      "agent": "oracle",
+      "reward": 1,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/oracle-click-bytesize-type"
+    },
+    {
+      "job": "oracle-click-hidden-arguments",
+      "task": "click-hidden-arguments",
+      "agent": "oracle",
+      "reward": 1,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/oracle-click-hidden-arguments"
+    },
+    {
+      "job": "oracle-click-timespan-type",
+      "task": "click-timespan-type",
+      "agent": "oracle",
+      "reward": 1,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/oracle-click-timespan-type"
+    },
+    {
+      "job": "oracle-click-truncate",
+      "task": "click-truncate",
+      "agent": "oracle",
+      "reward": 1,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/oracle-click-truncate"
+    },
+    {
+      "job": "oracle-fmtsize",
+      "task": "click-format-size",
+      "agent": "oracle",
+      "reward": 1,
+      "harbor_version": "0.25.0",
+      "verifier_log": "verifier/pytest-output.log captured in jobs/oracle-fmtsize"
+    }
+  ],
+  "summary": {
+    "n_trials": 10,
+    "n_solved_reward1": 5,
+    "n_unsolved_reward0": 5,
+    "all_pass": true
+  }
+}

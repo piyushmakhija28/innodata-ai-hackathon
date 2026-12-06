@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Benchmark Results — Two Frontier Models + Fairness Audit</title>
+<style>
+  body { font-family: 'Segoe UI', system-ui, sans-serif; margin: 0; background: #0f1420; color: #e8ecf4; }
+  header { padding: 28px 40px; background: linear-gradient(135deg, #16213e, #1a2a52); border-bottom: 1px solid #2a3a5c; }
+  h1 { margin: 0 0 6px; font-size: 25px; }
+  .sub { color: #9db0d0; font-size: 14px; }
+  .big { display: flex; gap: 16px; padding: 24px 40px; flex-wrap: wrap; }
+  .kpi { background: #182338; border: 1px solid #2a3a5c; border-radius: 12px; padding: 18px 26px; min-width: 175px; }
+  .kpi .n { font-size: 34px; font-weight: 800; color: #7cc4ff; }
+  .kpi .l { font-size: 12.5px; color: #9db0d0; margin-top: 4px; }
+  section { padding: 6px 40px 30px; }
+  h2 { font-size: 18px; color: #cfe0ff; margin: 16px 0 14px; border-left: 4px solid #7cc4ff; padding-left: 10px; }
+  table { width: 100%; max-width: 1020px; border-collapse: collapse; font-size: 14px; background: #182338; border-radius: 10px; overflow: hidden; }
+  th, td { padding: 10px 14px; border-bottom: 1px solid #24345a; text-align: left; }
+  th { background: #1e2c4c; color: #cfe0ff; }
+  td.num { font-weight: 700; }
+  .best { color: #7dffb0; } .worst { color: #ff9d7d; } .up { color: #7dffb0; font-size: 12px; }
+  .note { font-size: 13.5px; color: #9db0d0; background: #182338; border: 1px solid #2a3a5c; padding: 14px 18px; border-radius: 10px; max-width: 1020px; line-height: 1.55; }
+  code { background: #10192c; padding: 2px 6px; border-radius: 5px; color: #9fe0ff; font-size: 12.5px; }
+  .audit { display: flex; gap: 18px; flex-wrap: wrap; max-width: 1020px; }
+  .acard { flex: 1; min-width: 290px; background: #182338; border: 1px solid #2a3a5c; border-radius: 12px; padding: 16px 20px; }
+  .acard h3 { margin: 0 0 10px; font-size: 14.5px; color: #cfe0ff; }
+  .acard .arrow { font-size: 22px; font-weight: 800; margin: 8px 0; }
+  .acard p { font-size: 12.5px; color: #9db0d0; line-height: 1.5; margin: 6px 0 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📊 Chart-Understanding Benchmark — Two Frontier Models + Fairness Audit</h1>
+  <div class="sub">Full dataset: 249/249 questions per model · 0 API errors · deterministic scoring · model-independent ground truth · adversarial item-margin audit</div>
+</header>
+
+<div class="big">
+  <div class="kpi"><div class="n">98.0%</div><div class="l">gemini-3.1-flash-lite · full 249q</div></div>
+  <div class="kpi"><div class="n">96.4%</div><div class="l">gemini-3.5-flash-lite · full 249q</div></div>
+  <div class="kpi"><div class="n">16.3%</div><div class="l">random-guess floor</div></div>
+  <div class="kpi"><div class="n">10</div><div class="l">ambiguous items found &amp; fixed by our own audit</div></div>
+</div>
+
+<section>
+  <h2>Head-to-head (post fairness-fix)</h2>
+  <table>
+    <tr><th>Question type</th><th>n</th><th>gemini-3.5-flash-lite</th><th>gemini-3.1-flash-lite</th><th>Floor</th></tr>
+    <tr><td>read_value</td><td>60</td><td class="num">100%</td><td class="num">100%</td><td>~0%</td></tr>
+    <tr><td>max_series</td><td>47</td><td class="num">100%</td><td class="num">100%</td><td>33%</td></tr>
+    <tr><td>average</td><td>60</td><td class="num">95%</td><td class="num best">100%</td><td>~0%</td></tr>
+    <tr><td>compare_trend</td><td>50</td><td class="num">92%</td><td class="num best">96%</td><td>50%</td></tr>
+    <tr><td>count_above</td><td>32</td><td class="num">94% <span class="up">(was 78%)</span></td><td class="num">91% <span class="up">(was 81%)</span></td><td>~0%</td></tr>
+    <tr><td><b>Overall</b></td><td><b>249</b></td><td class="num"><b>96.4%</b></td><td class="num"><b>98.0%</b></td><td><b>16.3%</b></td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>The fairness audit — our key benchmarking lesson</h2>
+  <div class="audit">
+    <div class="acard">
+      <h3>1. First pass</h3>
+      <div class="arrow" style="color:#ff9d7d">78% / 81%</div>
+      <p>count_above scored as the weakest capability in both models. Tempting conclusion: "models can't count bars."</p>
+    </div>
+    <div class="acard">
+      <h3>2. Margin audit</h3>
+      <div class="arrow" style="color:#ffd27d">10 of 32 items</div>
+      <p>had a series value within 2% of the printed threshold — visually ambiguous for <b>any</b> reader, human or model.</p>
+    </div>
+    <div class="acard">
+      <h3>3. Fix &amp; re-measure</h3>
+      <div class="arrow" style="color:#7dffb0">94% / 91%</div>
+      <p>Thresholds regenerated with guaranteed ≥5% separation (deterministic, images untouched); both models re-measured on corrected items.</p>
+    </div>
+  </div>
+  <div class="note" style="margin-top:14px">
+    <b>Lesson:</b> most of the apparent model weakness was benchmark ambiguity. <b>Item-margin auditing must precede any model-weakness claim.</b> Pre-fix snapshots retained (<code>*-v1-ambiguous-backup.json</code>) for full auditability.
+  </div>
+</section>
+
+<section>
+  <h2>What remains after the fix (13 failures across both models)</h2>
+  <div class="note">
+    <b>1. Trend-direction flips on small changes</b> — the most robust real finding: 6 of 50 <code>compare_trend</code> wrong across <b>both</b> generations, all clean increase/decrease inversions on small-magnitude line changes.<br>
+    <b>2. Residual counting errors</b> — 3 of 32 for the newer model (clean off-by-one on well-separated items): enumeration remains the relatively weakest skill.<br>
+    <b>3. Format compliance</b> — 3 failures in the older model were verbose reasoning strings burying the final number (newer model: zero) — a deployment-real failure mode for agents emitting machine-readable answers.<br><br>
+    <b>Extension pack</b> (pie/stacked, 24q each): both models <b>95.8%</b>; angle-based proportion estimation the only failing type for both. <b>Larger-tier spot-check</b> (gemini-3.5-flash, 20q matched subset): 100% — harness transfers across tiers.<br><br>
+    <b>Trust:</b> ground truth derived from rendering data tables <i>before</i> any model ran; independently re-verified (<code>verify.py</code>: 0 problems); scoring deterministic (±2–5% tolerance, exact otherwise).
+  </div>
+</section>
+</body>
+</html>

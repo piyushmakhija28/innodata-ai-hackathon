@@ -1,0 +1,41 @@
+[
+  {
+    "qid": "chart-029-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Revenue' for 'Sep'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 305.0,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": ""
+  },
+  {
+    "qid": "chart-029-q2",
+    "type": "max_series",
+    "question": "In 'Sep', which series has the highest value? Reply with the series name only.",
+    "answer": "Revenue",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-029-q3",
+    "type": "compare_trend",
+    "question": "Did 'Revenue' increase or decrease from 'Sep' to 'Jun'? Reply with exactly one word: increase or decrease.",
+    "answer": "decrease",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-029-q4",
+    "type": "average",
+    "question": "What is the average value of 'Revenue' across all 4 categories shown? Reply with the number only.",
+    "answer": 323.7,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

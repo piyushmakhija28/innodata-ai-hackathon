@@ -1,0 +1,42 @@
+[
+  {
+    "qid": "chart-006-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Orders' for 'Apr'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 115.7,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "M$"
+  },
+  {
+    "qid": "chart-006-q3",
+    "type": "compare_trend",
+    "question": "Did 'Orders' increase or decrease from 'Apr' to 'May'? Reply with exactly one word: increase or decrease.",
+    "answer": "decrease",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-006-q4",
+    "type": "average",
+    "question": "What is the average value of 'Orders' across all 6 categories shown? Reply with the number only.",
+    "answer": 83.03,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  },
+  {
+    "qid": "chart-006-q5",
+    "type": "count_above",
+    "question": "For how many categories is 'Orders' strictly above 81.1? Reply with the number only.",
+    "answer": 3,
+    "check": {
+      "kind": "integer"
+    },
+    "threshold_min_gap_pct": 10.11
+  }
+]

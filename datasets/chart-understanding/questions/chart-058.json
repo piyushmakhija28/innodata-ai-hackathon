@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "chart-058-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Uptime' for 'Mar'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 495.4,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "M$"
+  },
+  {
+    "qid": "chart-058-q2",
+    "type": "max_series",
+    "question": "In 'Mar', which series has the highest value? Reply with the series name only.",
+    "answer": "Uptime",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-058-q4",
+    "type": "average",
+    "question": "What is the average value of 'Uptime' across all 5 categories shown? Reply with the number only.",
+    "answer": 500.78,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

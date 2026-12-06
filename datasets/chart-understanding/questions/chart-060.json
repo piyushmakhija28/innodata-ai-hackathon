@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "chart-060-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Latency' for 'Apr'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 267.6,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "M$"
+  },
+  {
+    "qid": "chart-060-q2",
+    "type": "max_series",
+    "question": "In 'Apr', which series has the highest value? Reply with the series name only.",
+    "answer": "Uptime",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-060-q4",
+    "type": "average",
+    "question": "What is the average value of 'Latency' across all 4 categories shown? Reply with the number only.",
+    "answer": 266.18,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

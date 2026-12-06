@@ -1,0 +1,41 @@
+[
+  {
+    "qid": "chart-034-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Latency' for 'Oct'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 569.5,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "$"
+  },
+  {
+    "qid": "chart-034-q2",
+    "type": "max_series",
+    "question": "In 'Oct', which series has the highest value? Reply with the series name only.",
+    "answer": "Latency",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-034-q3",
+    "type": "compare_trend",
+    "question": "Did 'Latency' increase or decrease from 'Oct' to 'Jan'? Reply with exactly one word: increase or decrease.",
+    "answer": "increase",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-034-q4",
+    "type": "average",
+    "question": "What is the average value of 'Latency' across all 6 categories shown? Reply with the number only.",
+    "answer": 762.7,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "qid": "chartx-010-q1",
+    "type": "segment_value",
+    "question": "In the stacked bar chart, what is the value of the 'Partners' segment (the one starting from the bottom) for 'Q2'? Reply with the number only.",
+    "answer": 152.7,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 8
+    }
+  },
+  {
+    "qid": "chartx-010-q2",
+    "type": "stack_total",
+    "question": "What is the TOTAL value of the stacked bar for 'Q2' (top of the stack)? Reply with the number only.",
+    "answer": 380.8,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

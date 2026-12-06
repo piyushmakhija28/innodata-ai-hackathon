@@ -1,0 +1,22 @@
+[
+  {
+    "qid": "chartx-011-q1",
+    "type": "segment_value",
+    "question": "In the stacked bar chart, what is the value of the 'Resellers' segment (the one starting from the bottom) for 'Aug'? Reply with the number only.",
+    "answer": 143.2,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 8
+    }
+  },
+  {
+    "qid": "chartx-011-q2",
+    "type": "stack_total",
+    "question": "What is the TOTAL value of the stacked bar for 'Aug' (top of the stack)? Reply with the number only.",
+    "answer": 208.0,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

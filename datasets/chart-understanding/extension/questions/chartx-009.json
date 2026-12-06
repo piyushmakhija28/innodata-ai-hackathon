@@ -1,0 +1,22 @@
+[
+  {
+    "qid": "chartx-009-q1",
+    "type": "segment_value",
+    "question": "In the stacked bar chart, what is the value of the 'Retail' segment (the one starting from the bottom) for 'Jun'? Reply with the number only.",
+    "answer": 24.6,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 8
+    }
+  },
+  {
+    "qid": "chartx-009-q2",
+    "type": "stack_total",
+    "question": "What is the TOTAL value of the stacked bar for 'Jun' (top of the stack)? Reply with the number only.",
+    "answer": 60.1,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

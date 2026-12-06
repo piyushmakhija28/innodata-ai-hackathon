@@ -1,0 +1,68 @@
+{
+  "benchmark": "chart-understanding EXTENSION",
+  "adds": "pie (proportion/angle estimation) + stacked bar (part-whole decomposition)",
+  "seed": 20260308,
+  "tasks": [
+    {
+      "task_id": "chartx-001",
+      "kind": "pie",
+      "image": "images/chartx-001.png"
+    },
+    {
+      "task_id": "chartx-002",
+      "kind": "pie",
+      "image": "images/chartx-002.png"
+    },
+    {
+      "task_id": "chartx-003",
+      "kind": "pie",
+      "image": "images/chartx-003.png"
+    },
+    {
+      "task_id": "chartx-004",
+      "kind": "pie",
+      "image": "images/chartx-004.png"
+    },
+    {
+      "task_id": "chartx-005",
+      "kind": "pie",
+      "image": "images/chartx-005.png"
+    },
+    {
+      "task_id": "chartx-006",
+      "kind": "pie",
+      "image": "images/chartx-006.png"
+    },
+    {
+      "task_id": "chartx-007",
+      "kind": "stacked",
+      "image": "images/chartx-007.png"
+    },
+    {
+      "task_id": "chartx-008",
+      "kind": "stacked",
+      "image": "images/chartx-008.png"
+    },
+    {
+      "task_id": "chartx-009",
+      "kind": "stacked",
+      "image": "images/chartx-009.png"
+    },
+    {
+      "task_id": "chartx-010",
+      "kind": "stacked",
+      "image": "images/chartx-010.png"
+    },
+    {
+      "task_id": "chartx-011",
+      "kind": "stacked",
+      "image": "images/chartx-011.png"
+    },
+    {
+      "task_id": "chartx-012",
+      "kind": "stacked",
+      "image": "images/chartx-012.png"
+    }
+  ],
+  "n_questions": 24
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "qid": "chart-011-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Orders' for 'May'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 669.9,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": ""
+  },
+  {
+    "qid": "chart-011-q4",
+    "type": "average",
+    "question": "What is the average value of 'Orders' across all 4 categories shown? Reply with the number only.",
+    "answer": 659.7,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

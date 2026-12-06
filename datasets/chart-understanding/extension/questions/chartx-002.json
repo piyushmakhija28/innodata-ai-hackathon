@@ -1,0 +1,21 @@
+[
+  {
+    "qid": "chartx-002-q1",
+    "type": "largest_slice",
+    "question": "In the pie chart, which category has the LARGEST share of the whole? Reply with the category name only.",
+    "answer": "Retail",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chartx-002-q2",
+    "type": "share_value",
+    "question": "Estimate the percentage share of 'Online' in the pie chart. Reply with the number only (no % sign).",
+    "answer": 32,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 10
+    }
+  }
+]

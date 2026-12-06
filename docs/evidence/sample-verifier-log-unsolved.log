@@ -1,0 +1,464 @@
+FFFFFFFFFFFFFFFFFFFFFF.................................................. [ 41%]
+........................................................................ [ 82%]
+..............................                                           [100%]
+=================================== FAILURES ===================================
+_______________________ test_format_size_decimal[0-0 B] ________________________
+
+num_bytes = 0, expected = '0 B'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+_______________________ test_format_size_decimal[1-1 B] ________________________
+
+num_bytes = 1, expected = '1 B'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+_____________________ test_format_size_decimal[999-999 B] ______________________
+
+num_bytes = 999, expected = '999 B'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+_____________________ test_format_size_decimal[1000-1 kB] ______________________
+
+num_bytes = 1000, expected = '1 kB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+_____________________ test_format_size_decimal[1001-1 kB] ______________________
+
+num_bytes = 1001, expected = '1 kB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+____________________ test_format_size_decimal[1153-1.2 kB] _____________________
+
+num_bytes = 1153, expected = '1.2 kB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+___________________ test_format_size_decimal[1500000-1.5 MB] ___________________
+
+num_bytes = 1500000, expected = '1.5 MB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+__________________ test_format_size_decimal[1000000000-1 GB] ___________________
+
+num_bytes = 1000000000, expected = '1 GB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+_______________ test_format_size_decimal[123456789000-123.5 GB] ________________
+
+num_bytes = 123456789000, expected = '123.5 GB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+___________ test_format_size_decimal[999999999999999999999-1000 EB] ____________
+
+num_bytes = 999999999999999999999, expected = '1000 EB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1, "1 B"),
+            (999, "999 B"),
+            (1000, "1 kB"),
+            (1001, "1 kB"),
+            (1153, "1.2 kB"),
+            (1500000, "1.5 MB"),
+            (1_000_000_000, "1 GB"),
+            (123_456_789_000, "123.5 GB"),
+            (999_999_999_999_999_999_999, "1000 EB"),
+        ],
+    )
+    def test_format_size_decimal(num_bytes, expected):
+>       assert click.format_size(num_bytes) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:29: AttributeError
+________________________ test_format_size_binary[0-0 B] ________________________
+
+num_bytes = 0, expected = '0 B'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1023, "1023 B"),
+            (1024, "1 KiB"),
+            (1536, "1.5 KiB"),
+            (1048576, "1 MiB"),
+            (5 * 1024**3, "5 GiB"),
+            (1024**4, "1 TiB"),
+        ],
+    )
+    def test_format_size_binary(num_bytes, expected):
+>       assert click.format_size(num_bytes, binary_units=True) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:45: AttributeError
+_____________________ test_format_size_binary[1023-1023 B] _____________________
+
+num_bytes = 1023, expected = '1023 B'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1023, "1023 B"),
+            (1024, "1 KiB"),
+            (1536, "1.5 KiB"),
+            (1048576, "1 MiB"),
+            (5 * 1024**3, "5 GiB"),
+            (1024**4, "1 TiB"),
+        ],
+    )
+    def test_format_size_binary(num_bytes, expected):
+>       assert click.format_size(num_bytes, binary_units=True) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:45: AttributeError
+_____________________ test_format_size_binary[1024-1 KiB] ______________________
+
+num_bytes = 1024, expected = '1 KiB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1023, "1023 B"),
+            (1024, "1 KiB"),
+            (1536, "1.5 KiB"),
+            (1048576, "1 MiB"),
+            (5 * 1024**3, "5 GiB"),
+            (1024**4, "1 TiB"),
+        ],
+    )
+    def test_format_size_binary(num_bytes, expected):
+>       assert click.format_size(num_bytes, binary_units=True) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:45: AttributeError
+____________________ test_format_size_binary[1536-1.5 KiB] _____________________
+
+num_bytes = 1536, expected = '1.5 KiB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1023, "1023 B"),
+            (1024, "1 KiB"),
+            (1536, "1.5 KiB"),
+            (1048576, "1 MiB"),
+            (5 * 1024**3, "5 GiB"),
+            (1024**4, "1 TiB"),
+        ],
+    )
+    def test_format_size_binary(num_bytes, expected):
+>       assert click.format_size(num_bytes, binary_units=True) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:45: AttributeError
+____________________ test_format_size_binary[1048576-1 MiB] ____________________
+
+num_bytes = 1048576, expected = '1 MiB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1023, "1023 B"),
+            (1024, "1 KiB"),
+            (1536, "1.5 KiB"),
+            (1048576, "1 MiB"),
+            (5 * 1024**3, "5 GiB"),
+            (1024**4, "1 TiB"),
+        ],
+    )
+    def test_format_size_binary(num_bytes, expected):
+>       assert click.format_size(num_bytes, binary_units=True) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:45: AttributeError
+__________________ test_format_size_binary[5368709120-5 GiB] ___________________
+
+num_bytes = 5368709120, expected = '5 GiB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1023, "1023 B"),
+            (1024, "1 KiB"),
+            (1536, "1.5 KiB"),
+            (1048576, "1 MiB"),
+            (5 * 1024**3, "5 GiB"),
+            (1024**4, "1 TiB"),
+        ],
+    )
+    def test_format_size_binary(num_bytes, expected):
+>       assert click.format_size(num_bytes, binary_units=True) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:45: AttributeError
+_________________ test_format_size_binary[1099511627776-1 TiB] _________________
+
+num_bytes = 1099511627776, expected = '1 TiB'
+
+    @pytest.mark.parametrize(
+        ("num_bytes", "expected"),
+        [
+            (0, "0 B"),
+            (1023, "1023 B"),
+            (1024, "1 KiB"),
+            (1536, "1.5 KiB"),
+            (1048576, "1 MiB"),
+            (5 * 1024**3, "5 GiB"),
+            (1024**4, "1 TiB"),
+        ],
+    )
+    def test_format_size_binary(num_bytes, expected):
+>       assert click.format_size(num_bytes, binary_units=True) == expected
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:45: AttributeError
+____________________ test_format_size_rejects_negative[-1] _____________________
+
+value = -1
+
+    @pytest.mark.parametrize("value", [-1, -1024, -10**9])
+    def test_format_size_rejects_negative(value):
+        with pytest.raises(ValueError):
+>           click.format_size(value)
+E           AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:51: AttributeError
+___________________ test_format_size_rejects_negative[-1024] ___________________
+
+value = -1024
+
+    @pytest.mark.parametrize("value", [-1, -1024, -10**9])
+    def test_format_size_rejects_negative(value):
+        with pytest.raises(ValueError):
+>           click.format_size(value)
+E           AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:51: AttributeError
+________________ test_format_size_rejects_negative[-1000000000] ________________
+
+value = -1000000000
+
+    @pytest.mark.parametrize("value", [-1, -1024, -10**9])
+    def test_format_size_rejects_negative(value):
+        with pytest.raises(ValueError):
+>           click.format_size(value)
+E           AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:51: AttributeError
+________________________ test_format_size_is_public_api ________________________
+
+    def test_format_size_is_public_api():
+        from click import utils
+    
+>       assert utils.format_size is click.format_size
+E       AttributeError: module 'click.utils' has no attribute 'format_size'
+
+tests/test_outputs.py:57: AttributeError
+______________________ test_format_size_docstring_exists _______________________
+
+    def test_format_size_docstring_exists():
+>       assert click.format_size.__doc__ is not None
+E       AttributeError: module 'click' has no attribute 'format_size'
+
+tests/test_outputs.py:61: AttributeError
+=========================== short test summary info ============================
+FAILED tests/test_outputs.py::test_format_size_decimal[0-0 B] - AttributeErro...
+FAILED tests/test_outputs.py::test_format_size_decimal[1-1 B] - AttributeErro...
+FAILED tests/test_outputs.py::test_format_size_decimal[999-999 B] - Attribute...
+FAILED tests/test_outputs.py::test_format_size_decimal[1000-1 kB] - Attribute...
+FAILED tests/test_outputs.py::test_format_size_decimal[1001-1 kB] - Attribute...
+FAILED tests/test_outputs.py::test_format_size_decimal[1153-1.2 kB] - Attribu...
+FAILED tests/test_outputs.py::test_format_size_decimal[1500000-1.5 MB] - Attr...
+FAILED tests/test_outputs.py::test_format_size_decimal[1000000000-1 GB] - Att...
+FAILED tests/test_outputs.py::test_format_size_decimal[123456789000-123.5 GB]
+FAILED tests/test_outputs.py::test_format_size_decimal[999999999999999999999-1000 EB]
+FAILED tests/test_outputs.py::test_format_size_binary[0-0 B] - AttributeError...
+FAILED tests/test_outputs.py::test_format_size_binary[1023-1023 B] - Attribut...
+FAILED tests/test_outputs.py::test_format_size_binary[1024-1 KiB] - Attribute...
+FAILED tests/test_outputs.py::test_format_size_binary[1536-1.5 KiB] - Attribu...
+FAILED tests/test_outputs.py::test_format_size_binary[1048576-1 MiB] - Attrib...
+FAILED tests/test_outputs.py::test_format_size_binary[5368709120-5 GiB] - Att...
+FAILED tests/test_outputs.py::test_format_size_binary[1099511627776-1 TiB] - ...
+FAILED tests/test_outputs.py::test_format_size_rejects_negative[-1] - Attribu...
+FAILED tests/test_outputs.py::test_format_size_rejects_negative[-1024] - Attr...
+FAILED tests/test_outputs.py::test_format_size_rejects_negative[-1000000000]
+FAILED tests/test_outputs.py::test_format_size_is_public_api - AttributeError...
+FAILED tests/test_outputs.py::test_format_size_docstring_exists - AttributeEr...
+22 failed, 152 passed in 0.41s

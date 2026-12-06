@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "chart-003-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Budget' for 'Feb'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 454.7,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "$"
+  },
+  {
+    "qid": "chart-003-q2",
+    "type": "max_series",
+    "question": "In 'Feb', which series has the highest value? Reply with the series name only.",
+    "answer": "Budget",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-003-q4",
+    "type": "average",
+    "question": "What is the average value of 'Budget' across all 5 categories shown? Reply with the number only.",
+    "answer": 439.1,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

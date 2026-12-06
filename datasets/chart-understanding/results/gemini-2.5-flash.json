@@ -1,0 +1,94 @@
+{
+  "summary": {
+    "model": "gemini-2.5-flash",
+    "n_questions": 9,
+    "overall_accuracy": 0.0,
+    "by_type": {
+      "read_value": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "max_series": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "compare_trend": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "average": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "count_above": {
+        "n": 1,
+        "accuracy": 0.0
+      }
+    }
+  },
+  "records": [
+    {
+      "qid": "chart-001-q1",
+      "type": "read_value",
+      "correct": false,
+      "expected": 163.6,
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    },
+    {
+      "qid": "chart-001-q2",
+      "type": "max_series",
+      "correct": false,
+      "expected": "Churn",
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    },
+    {
+      "qid": "chart-001-q3",
+      "type": "compare_trend",
+      "correct": false,
+      "expected": "increase",
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    },
+    {
+      "qid": "chart-001-q4",
+      "type": "average",
+      "correct": false,
+      "expected": 177.66,
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    },
+    {
+      "qid": "chart-002-q1",
+      "type": "read_value",
+      "correct": false,
+      "expected": 286.8,
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    },
+    {
+      "qid": "chart-002-q2",
+      "type": "max_series",
+      "correct": false,
+      "expected": "Uptime",
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    },
+    {
+      "qid": "chart-002-q3",
+      "type": "compare_trend",
+      "correct": false,
+      "expected": "decrease",
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    },
+    {
+      "qid": "chart-002-q4",
+      "type": "average",
+      "correct": false,
+      "expected": 231.9,
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    },
+    {
+      "qid": "chart-002-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 2,
+      "raw": "__ERROR__ HTTP Error 404: Not Found"
+    }
+  ]
+}

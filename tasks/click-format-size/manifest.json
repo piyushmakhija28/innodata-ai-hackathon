@@ -1,0 +1,16 @@
+{
+  "task_id": "click-format-size",
+  "title": "Add click.format_size() human-readable byte-size formatter",
+  "repository": "pallets/click",
+  "baseline_version": "click 8.1.8",
+  "baseline_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "harbor_schema": "task interface v0.25.x (task.toml / instruction.md / environment / solution / tests)",
+  "validation": {
+    "reference_implementation_passes_tests": true,
+    "baseline_fails_feature_tests": true,
+    "regression_suite": [
+      "tests/test_utils.py",
+      "tests/test_basic.py"
+    ]
+  }
+}

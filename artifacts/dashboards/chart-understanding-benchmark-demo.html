@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chart-Understanding Benchmark — Demo</title>
+<style>
+  body { font-family: 'Segoe UI', system-ui, sans-serif; margin: 0; background: #0f1420; color: #e8ecf4; }
+  header { padding: 28px 40px; background: linear-gradient(135deg, #16213e, #1a2a52); border-bottom: 1px solid #2a3a5c; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  .sub { color: #9db0d0; font-size: 14px; }
+  .stats { display: flex; gap: 16px; padding: 20px 40px; flex-wrap: wrap; }
+  .stat { background: #182338; border: 1px solid #2a3a5c; border-radius: 10px; padding: 14px 22px; min-width: 130px; }
+  .stat .n { font-size: 26px; font-weight: 700; color: #7cc4ff; }
+  .stat .l { font-size: 12px; color: #9db0d0; margin-top: 4px; }
+  section { padding: 8px 40px 30px; }
+  h2 { font-size: 18px; color: #cfe0ff; margin: 18px 0 12px; border-left: 4px solid #7cc4ff; padding-left: 10px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; }
+  .card { background: #182338; border: 1px solid #2a3a5c; border-radius: 12px; overflow: hidden; }
+  .card img { width: 100%; display: block; background: #fff; }
+  .card .body { padding: 12px 16px; }
+  .q { font-size: 13.5px; line-height: 1.45; margin: 6px 0; }
+  .ans { display: inline-block; margin: 4px 6px 0 0; font-size: 12px; padding: 3px 10px; border-radius: 20px; }
+  .num { background: #143d2b; color: #7dffb0; border: 1px solid #1f6b45; }
+  .exact { background: #3d2b14; color: #ffd27d; border: 1px solid #6b4f1f; }
+  .tid { font-size: 11px; color: #7c8db0; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #182338; border-radius: 10px; overflow: hidden; }
+  th, td { padding: 9px 14px; border-bottom: 1px solid #24345a; text-align: left; }
+  th { background: #1e2c4c; color: #cfe0ff; font-weight: 600; }
+  .note { font-size: 13px; color: #9db0d0; background: #182338; border: 1px solid #2a3a5c; padding: 12px 16px; border-radius: 10px; margin-top: 14px; line-height: 1.5; }
+  code { background: #10192c; padding: 2px 6px; border-radius: 5px; color: #9fe0ff; font-size: 12.5px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📊 Chart-Understanding Benchmark — Sample Tasks</h1>
+  <div class="sub">Innodata AI Hackathon · Challenge 2 · 60 tasks / 249 questions · ground truth from rendering data tables, model-independent</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="n">60</div><div class="l">chart tasks</div></div>
+  <div class="stat"><div class="n">249</div><div class="l">questions</div></div>
+  <div class="stat"><div class="n">5</div><div class="l">capability types</div></div>
+  <div class="stat"><div class="n">0</div><div class="l">ground-truth problems (verify.py)</div></div>
+  <div class="stat"><div class="n">±2–5%</div><div class="l">numeric tolerance</div></div>
+</div>
+
+<section>
+  <h2>Sample tasks (3 of 60)</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="chart-001.png" alt="chart-001">
+      <div class="body">
+        <div class="tid">chart-001 · grouped bar · 5 categories</div>
+        <div class="q"><b>Q1 read_value:</b> What was the value of 'Budget' for 'Jul'? (±2%)</div>
+        <span class="ans num">163.6</span>
+        <div class="q"><b>Q2 max_series:</b> In 'Jul', which series is highest?</div>
+        <span class="ans exact">Churn</span>
+        <div class="q"><b>Q3 compare_trend:</b> 'Budget' Jul → Aug?</div>
+        <span class="ans exact">increase</span>
+      </div>
+    </div>
+    <div class="card">
+      <img src="chart-003.png" alt="chart-003">
+      <div class="body">
+        <div class="tid">chart-003 · grouped bar · 6 categories</div>
+        <div class="q"><b>Q read_value:</b> Exact value of a series at a category (±2%)</div>
+        <span class="ans num">from data table</span>
+        <div class="q"><b>Q average:</b> Aggregate a series across all categories (±5%)</div>
+        <span class="ans num">from data table</span>
+        <div class="q"><b>Q count_above:</b> Count categories above a threshold (exact)</div>
+        <span class="ans exact">integer</span>
+      </div>
+    </div>
+    <div class="card">
+      <img src="chart-005.png" alt="chart-005">
+      <div class="body">
+        <div class="tid">chart-005 · line chart · trend reading</div>
+        <div class="q"><b>Q compare_trend:</b> increase/decrease between two categories — constructed with ≥5% real change so the answer is unambiguous</div>
+        <span class="ans exact">increase | decrease</span>
+        <div class="q"><b>Q read_value:</b> point reading with gridlines</div>
+        <span class="ans num">±2%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Scoring contract</h2>
+  <table>
+    <tr><th>Type</th><th>Checks</th><th>Rule</th></tr>
+    <tr><td>read_value</td><td>exact value reading from axes/gridlines</td><td>numeric, ±2% relative</td></tr>
+    <tr><td>max_series</td><td>multi-series comparison</td><td>exact series name</td></tr>
+    <tr><td>compare_trend</td><td>trend judgement</td><td>exact choice (increase/decrease)</td></tr>
+    <tr><td>average</td><td>aggregation over categories</td><td>numeric, ±5% relative</td></tr>
+    <tr><td>count_above</td><td>threshold counting</td><td>exact integer</td></tr>
+  </table>
+  <div class="note">
+    <b>Why this is trustworthy:</b> every answer is computed from the same seeded data table used to render the image — <i>before</i> any model sees it. <code>verify.py</code> recomputes all 249 answers from the stored CSV tables (0 mismatches), so references are independent of the evaluated model and fully auditable.<br><br>
+    <b>Run an evaluation:</b> <code>python pipeline/visual/eval_model.py --model gpt-4o --limit 20</code> (any OpenAI-compatible vision endpoint) → per-type accuracy = strengths/weaknesses readout.
+  </div>
+</section>
+</body>
+</html>

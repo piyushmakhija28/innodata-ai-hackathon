@@ -1,0 +1,11 @@
+Independent implementation check (achievable-requirements evidence)
+Fresh implementations written from instruction.md semantics ONLY (different
+code structure than the synthesized reference patch), then run against the
+spec's feature tests:
+
+  format_size: independent impl vs feature tests: 22 passed in 0.48s
+  truncate: independent impl vs feature tests: 14 passed in 0.11s
+
+Passing feature tests on an independently-written implementation proves
+the requirements are achievable and the tests are not overfitted to the
+reference patch.

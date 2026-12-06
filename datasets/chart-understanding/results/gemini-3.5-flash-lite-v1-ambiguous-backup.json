@@ -1,0 +1,1774 @@
+{
+  "summary": {
+    "model": "gemini-3.5-flash-lite",
+    "n_questions": 249,
+    "overall_accuracy": 0.9438,
+    "by_type": {
+      "read_value": {
+        "n": 60,
+        "accuracy": 1.0
+      },
+      "max_series": {
+        "n": 47,
+        "accuracy": 1.0
+      },
+      "compare_trend": {
+        "n": 50,
+        "accuracy": 0.92
+      },
+      "average": {
+        "n": 60,
+        "accuracy": 0.95
+      },
+      "count_above": {
+        "n": 32,
+        "accuracy": 0.7812
+      }
+    }
+  },
+  "records": [
+    {
+      "qid": "chart-001-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 163.6,
+      "raw": "163.6"
+    },
+    {
+      "qid": "chart-001-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Churn",
+      "raw": "Churn"
+    },
+    {
+      "qid": "chart-001-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-001-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 177.66,
+      "raw": "178"
+    },
+    {
+      "qid": "chart-002-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 286.8,
+      "raw": "285.8"
+    },
+    {
+      "qid": "chart-002-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-002-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-002-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 231.9,
+      "raw": "230"
+    },
+    {
+      "qid": "chart-002-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-003-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 454.7,
+      "raw": "455"
+    },
+    {
+      "qid": "chart-003-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Budget",
+      "raw": "Budget"
+    },
+    {
+      "qid": "chart-003-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 439.1,
+      "raw": "440"
+    },
+    {
+      "qid": "chart-004-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 194.9,
+      "raw": "195.4"
+    },
+    {
+      "qid": "chart-004-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-004-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 349.82,
+      "raw": "350"
+    },
+    {
+      "qid": "chart-004-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-005-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 566.6,
+      "raw": "565.1"
+    },
+    {
+      "qid": "chart-005-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Signups",
+      "raw": "Signups"
+    },
+    {
+      "qid": "chart-005-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-005-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 599.3,
+      "raw": "599.5"
+    },
+    {
+      "qid": "chart-005-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 5,
+      "raw": "5"
+    },
+    {
+      "qid": "chart-006-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 115.7,
+      "raw": "115.5"
+    },
+    {
+      "qid": "chart-006-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-006-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 83.03,
+      "raw": "81.5"
+    },
+    {
+      "qid": "chart-006-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-007-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 163.4,
+      "raw": "163.1"
+    },
+    {
+      "qid": "chart-007-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-007-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-007-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 137.93,
+      "raw": "140.5"
+    },
+    {
+      "qid": "chart-007-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-008-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 176.2,
+      "raw": "176.5"
+    },
+    {
+      "qid": "chart-008-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-008-q4",
+      "type": "average",
+      "correct": false,
+      "expected": 197.15,
+      "raw": "222.75"
+    },
+    {
+      "qid": "chart-008-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-009-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 43.6,
+      "raw": "43.5"
+    },
+    {
+      "qid": "chart-009-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-009-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 67.33,
+      "raw": "67.17"
+    },
+    {
+      "qid": "chart-009-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-010-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 85.2,
+      "raw": "85"
+    },
+    {
+      "qid": "chart-010-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Revenue",
+      "raw": "Revenue"
+    },
+    {
+      "qid": "chart-010-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-010-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 76.65,
+      "raw": "76.5"
+    },
+    {
+      "qid": "chart-011-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 669.9,
+      "raw": "668.6"
+    },
+    {
+      "qid": "chart-011-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 659.7,
+      "raw": "656.5"
+    },
+    {
+      "qid": "chart-012-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 631.4,
+      "raw": "632.1"
+    },
+    {
+      "qid": "chart-012-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Profit",
+      "raw": "Profit"
+    },
+    {
+      "qid": "chart-012-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-012-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 625.52,
+      "raw": "625"
+    },
+    {
+      "qid": "chart-012-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-013-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 1036.0,
+      "raw": "1037.5"
+    },
+    {
+      "qid": "chart-013-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Revenue",
+      "raw": "Revenue"
+    },
+    {
+      "qid": "chart-013-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-013-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 1347.35,
+      "raw": "1350"
+    },
+    {
+      "qid": "chart-013-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-014-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 44.4,
+      "raw": "44.5"
+    },
+    {
+      "qid": "chart-014-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Churn",
+      "raw": "Churn"
+    },
+    {
+      "qid": "chart-014-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-014-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 41.88,
+      "raw": "43.5"
+    },
+    {
+      "qid": "chart-014-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-015-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 580.7,
+      "raw": "580"
+    },
+    {
+      "qid": "chart-015-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Latency",
+      "raw": "Latency"
+    },
+    {
+      "qid": "chart-015-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-015-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 696.9,
+      "raw": "701"
+    },
+    {
+      "qid": "chart-015-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-016-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 378.7,
+      "raw": "378.1"
+    },
+    {
+      "qid": "chart-016-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Expenses",
+      "raw": "Expenses"
+    },
+    {
+      "qid": "chart-016-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-016-q4",
+      "type": "average",
+      "correct": false,
+      "expected": 415.8,
+      "raw": "437.5"
+    },
+    {
+      "qid": "chart-016-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-017-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 97.5,
+      "raw": "96.8"
+    },
+    {
+      "qid": "chart-017-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Churn",
+      "raw": "Churn"
+    },
+    {
+      "qid": "chart-017-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 105.56,
+      "raw": "101.4"
+    },
+    {
+      "qid": "chart-018-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 32.7,
+      "raw": "32.7"
+    },
+    {
+      "qid": "chart-018-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-018-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 25.02,
+      "raw": "25"
+    },
+    {
+      "qid": "chart-018-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-019-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 88.3,
+      "raw": "88.4"
+    },
+    {
+      "qid": "chart-019-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Orders",
+      "raw": "Orders"
+    },
+    {
+      "qid": "chart-019-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 92.62,
+      "raw": "92.5"
+    },
+    {
+      "qid": "chart-020-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 29.0,
+      "raw": "28.9"
+    },
+    {
+      "qid": "chart-020-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Churn",
+      "raw": "Churn"
+    },
+    {
+      "qid": "chart-020-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-020-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 33.88,
+      "raw": "34.02"
+    },
+    {
+      "qid": "chart-020-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 4,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-021-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 1670.7,
+      "raw": "1666.7"
+    },
+    {
+      "qid": "chart-021-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Churn",
+      "raw": "Churn"
+    },
+    {
+      "qid": "chart-021-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-021-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 1765.08,
+      "raw": "1762.5"
+    },
+    {
+      "qid": "chart-022-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 367.5,
+      "raw": "368.5"
+    },
+    {
+      "qid": "chart-022-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Budget",
+      "raw": "Budget"
+    },
+    {
+      "qid": "chart-022-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 428.83,
+      "raw": "434"
+    },
+    {
+      "qid": "chart-023-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 59.6,
+      "raw": "59.5"
+    },
+    {
+      "qid": "chart-023-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Latency",
+      "raw": "Latency"
+    },
+    {
+      "qid": "chart-023-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-023-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 60.7,
+      "raw": "60.5"
+    },
+    {
+      "qid": "chart-024-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 152.2,
+      "raw": "152"
+    },
+    {
+      "qid": "chart-024-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Profit",
+      "raw": "Profit"
+    },
+    {
+      "qid": "chart-024-q3",
+      "type": "compare_trend",
+      "correct": false,
+      "expected": "increase",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-024-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 171.95,
+      "raw": "171.5"
+    },
+    {
+      "qid": "chart-024-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-025-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 1373.3,
+      "raw": "1373.3"
+    },
+    {
+      "qid": "chart-025-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-025-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 1452.13,
+      "raw": "1474.33"
+    },
+    {
+      "qid": "chart-026-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 122.3,
+      "raw": "121.7"
+    },
+    {
+      "qid": "chart-026-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Churn",
+      "raw": "Churn"
+    },
+    {
+      "qid": "chart-026-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-026-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 104.68,
+      "raw": "105"
+    },
+    {
+      "qid": "chart-026-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 5,
+      "raw": "To find the number of categories where 'Expenses' is strictly above 77.4 M$, we look at the blue bars for each month:\n\n1. **May**: ~121 M$ (above 77.4)\n2. **Sep**: ~113 M$ (above 77.4)\n3. **Feb**: ~113 M$ (above 77.4)\n4. **Oct**: ~111 M$ (above 77.4)\n5. **Jan**: ~92 M$ (above 77.4)\n6. **Apr**: ~74 M"
+    },
+    {
+      "qid": "chart-027-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 419.1,
+      "raw": "419.4"
+    },
+    {
+      "qid": "chart-027-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Churn",
+      "raw": "Churn"
+    },
+    {
+      "qid": "chart-027-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-027-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 439.27,
+      "raw": "439"
+    },
+    {
+      "qid": "chart-028-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 36.6,
+      "raw": "36.6"
+    },
+    {
+      "qid": "chart-028-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Signups",
+      "raw": "Signups"
+    },
+    {
+      "qid": "chart-028-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-028-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 40.85,
+      "raw": "41.125"
+    },
+    {
+      "qid": "chart-028-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-029-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 305.0,
+      "raw": "304.2"
+    },
+    {
+      "qid": "chart-029-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Revenue",
+      "raw": "Revenue"
+    },
+    {
+      "qid": "chart-029-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-029-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 323.7,
+      "raw": "324"
+    },
+    {
+      "qid": "chart-030-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 280.8,
+      "raw": "280"
+    },
+    {
+      "qid": "chart-030-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-030-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 358.56,
+      "raw": "365"
+    },
+    {
+      "qid": "chart-030-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-031-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 1524.3,
+      "raw": "1523.5"
+    },
+    {
+      "qid": "chart-031-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Budget",
+      "raw": "Budget"
+    },
+    {
+      "qid": "chart-031-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-031-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 1345.55,
+      "raw": "1396.25"
+    },
+    {
+      "qid": "chart-031-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-032-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 183.8,
+      "raw": "183.8"
+    },
+    {
+      "qid": "chart-032-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-032-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-032-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 165.76,
+      "raw": "168.2"
+    },
+    {
+      "qid": "chart-033-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 3066.1,
+      "raw": "3061.5"
+    },
+    {
+      "qid": "chart-033-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Profit",
+      "raw": "Profit"
+    },
+    {
+      "qid": "chart-033-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-033-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 2472.65,
+      "raw": "2450"
+    },
+    {
+      "qid": "chart-034-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 569.5,
+      "raw": "566.7"
+    },
+    {
+      "qid": "chart-034-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Latency",
+      "raw": "Latency"
+    },
+    {
+      "qid": "chart-034-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-034-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 762.7,
+      "raw": "793.33"
+    },
+    {
+      "qid": "chart-035-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 477.3,
+      "raw": "477.8"
+    },
+    {
+      "qid": "chart-035-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Expenses",
+      "raw": "Expenses"
+    },
+    {
+      "qid": "chart-035-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-035-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 580.27,
+      "raw": "581.25"
+    },
+    {
+      "qid": "chart-035-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-036-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 354.1,
+      "raw": "353.4"
+    },
+    {
+      "qid": "chart-036-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 334.64,
+      "raw": "334.8"
+    },
+    {
+      "qid": "chart-037-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 988.1,
+      "raw": "989.1"
+    },
+    {
+      "qid": "chart-037-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-037-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-037-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 1198.48,
+      "raw": "1200"
+    },
+    {
+      "qid": "chart-037-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 1,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-038-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 198.7,
+      "raw": "198.8"
+    },
+    {
+      "qid": "chart-038-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Budget",
+      "raw": "Budget"
+    },
+    {
+      "qid": "chart-038-q3",
+      "type": "compare_trend",
+      "correct": false,
+      "expected": "increase",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-038-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 254.93,
+      "raw": "250"
+    },
+    {
+      "qid": "chart-038-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-039-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 38.0,
+      "raw": "37.9"
+    },
+    {
+      "qid": "chart-039-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Budget",
+      "raw": "Budget"
+    },
+    {
+      "qid": "chart-039-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-039-q4",
+      "type": "average",
+      "correct": false,
+      "expected": 52.94,
+      "raw": "To find the average value of 'Revenue' across the 5 categories (time points: Jun, Jan, Nov, Dec, Apr):\n\n1. Read the approximate 'Revenue' values for each month from the blue line:\n   - Jun: ~38\n   - Jan: ~45.6\n   - Nov: ~53.8\n   - Dec: ~59\n   - Apr: ~68.2\n\n2. Sum the values:\n   38 + 45.6 + 53.8 + 59"
+    },
+    {
+      "qid": "chart-039-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-040-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 182.1,
+      "raw": "182.1"
+    },
+    {
+      "qid": "chart-040-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-040-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 218.47,
+      "raw": "219"
+    },
+    {
+      "qid": "chart-041-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 179.7,
+      "raw": "178.5"
+    },
+    {
+      "qid": "chart-041-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Budget",
+      "raw": "Budget"
+    },
+    {
+      "qid": "chart-041-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-041-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 218.82,
+      "raw": "224"
+    },
+    {
+      "qid": "chart-042-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 498.5,
+      "raw": "500"
+    },
+    {
+      "qid": "chart-042-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Visitors",
+      "raw": "Visitors"
+    },
+    {
+      "qid": "chart-042-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-042-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 617.02,
+      "raw": "615"
+    },
+    {
+      "qid": "chart-042-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 3,
+      "raw": "To find how many categories (months) have 'Churn' strictly above 621.1 k$, let's examine the blue bars (Churn) for each month from the chart:\n\n1. **May**: ~700 k$ (Above 621.1)\n2. **Jan**: ~668 k$ (Above 621.1)\n3. **Mar**: ~643 k$ (Above 621.1)\n4. **Apr**: ~563 k$ (Below 621.1)\n5. **Dec**: ~498 k$ ("
+    },
+    {
+      "qid": "chart-043-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 72.0,
+      "raw": "71.6"
+    },
+    {
+      "qid": "chart-043-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Orders",
+      "raw": "Orders"
+    },
+    {
+      "qid": "chart-043-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-043-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 80.93,
+      "raw": "81.33"
+    },
+    {
+      "qid": "chart-044-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 39.1,
+      "raw": "38.9"
+    },
+    {
+      "qid": "chart-044-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Visitors",
+      "raw": "Visitors"
+    },
+    {
+      "qid": "chart-044-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-044-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 40.44,
+      "raw": "40"
+    },
+    {
+      "qid": "chart-045-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 610.1,
+      "raw": "610.7"
+    },
+    {
+      "qid": "chart-045-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-045-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 533.42,
+      "raw": "539.75"
+    },
+    {
+      "qid": "chart-046-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 556.7,
+      "raw": "555.6"
+    },
+    {
+      "qid": "chart-046-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-046-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-046-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 611.27,
+      "raw": "609"
+    },
+    {
+      "qid": "chart-046-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 3,
+      "raw": "3"
+    },
+    {
+      "qid": "chart-047-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 324.1,
+      "raw": "323.5"
+    },
+    {
+      "qid": "chart-047-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Revenue",
+      "raw": "Revenue"
+    },
+    {
+      "qid": "chart-047-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 310.5,
+      "raw": "310"
+    },
+    {
+      "qid": "chart-048-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 91.4,
+      "raw": "90.7"
+    },
+    {
+      "qid": "chart-048-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Latency",
+      "raw": "Latency"
+    },
+    {
+      "qid": "chart-048-q3",
+      "type": "compare_trend",
+      "correct": false,
+      "expected": "increase",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-048-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 106.98,
+      "raw": "108"
+    },
+    {
+      "qid": "chart-048-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-049-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 62.9,
+      "raw": "62.5"
+    },
+    {
+      "qid": "chart-049-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Budget",
+      "raw": "Budget"
+    },
+    {
+      "qid": "chart-049-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-049-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 101.35,
+      "raw": "100"
+    },
+    {
+      "qid": "chart-049-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-050-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 61.5,
+      "raw": "61.5"
+    },
+    {
+      "qid": "chart-050-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-050-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 83.88,
+      "raw": "86.17"
+    },
+    {
+      "qid": "chart-050-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 1,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-051-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 377.4,
+      "raw": "377.9"
+    },
+    {
+      "qid": "chart-051-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Signups",
+      "raw": "Signups"
+    },
+    {
+      "qid": "chart-051-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-051-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 384.22,
+      "raw": "380"
+    },
+    {
+      "qid": "chart-051-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 5,
+      "raw": "5"
+    },
+    {
+      "qid": "chart-052-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 129.6,
+      "raw": "130"
+    },
+    {
+      "qid": "chart-052-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Signups",
+      "raw": "Signups"
+    },
+    {
+      "qid": "chart-052-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-052-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 132.5,
+      "raw": "132.5"
+    },
+    {
+      "qid": "chart-052-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-053-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 987.6,
+      "raw": "987.5"
+    },
+    {
+      "qid": "chart-053-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Orders",
+      "raw": "Orders"
+    },
+    {
+      "qid": "chart-053-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-053-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 924.33,
+      "raw": "925"
+    },
+    {
+      "qid": "chart-054-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 39.6,
+      "raw": "39.6"
+    },
+    {
+      "qid": "chart-054-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Latency",
+      "raw": "Latency"
+    },
+    {
+      "qid": "chart-054-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-054-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 34.07,
+      "raw": "34.25"
+    },
+    {
+      "qid": "chart-055-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 115.0,
+      "raw": "114.8"
+    },
+    {
+      "qid": "chart-055-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Signups",
+      "raw": "Signups"
+    },
+    {
+      "qid": "chart-055-q3",
+      "type": "compare_trend",
+      "correct": false,
+      "expected": "increase",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-055-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 120.6,
+      "raw": "120.75"
+    },
+    {
+      "qid": "chart-056-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 856.2,
+      "raw": "855"
+    },
+    {
+      "qid": "chart-056-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Profit",
+      "raw": "Profit"
+    },
+    {
+      "qid": "chart-056-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 843.38,
+      "raw": "842.5"
+    },
+    {
+      "qid": "chart-057-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 333.9,
+      "raw": "333.3"
+    },
+    {
+      "qid": "chart-057-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-057-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 298.15,
+      "raw": "300"
+    },
+    {
+      "qid": "chart-057-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 3,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-058-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 495.4,
+      "raw": "495.6"
+    },
+    {
+      "qid": "chart-058-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-058-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 500.78,
+      "raw": "505.4"
+    },
+    {
+      "qid": "chart-059-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 176.3,
+      "raw": "176.1"
+    },
+    {
+      "qid": "chart-059-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-059-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-059-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 155.92,
+      "raw": "155"
+    },
+    {
+      "qid": "chart-059-q5",
+      "type": "count_above",
+      "correct": false,
+      "expected": 4,
+      "raw": "5"
+    },
+    {
+      "qid": "chart-060-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 267.6,
+      "raw": "266.7"
+    },
+    {
+      "qid": "chart-060-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-060-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 266.18,
+      "raw": "264.5"
+    }
+  ]
+}

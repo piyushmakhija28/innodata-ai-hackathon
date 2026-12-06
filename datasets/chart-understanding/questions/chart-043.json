@@ -1,0 +1,41 @@
+[
+  {
+    "qid": "chart-043-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Expenses' for 'Aug'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 72.0,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "$"
+  },
+  {
+    "qid": "chart-043-q2",
+    "type": "max_series",
+    "question": "In 'Aug', which series has the highest value? Reply with the series name only.",
+    "answer": "Orders",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-043-q3",
+    "type": "compare_trend",
+    "question": "Did 'Expenses' increase or decrease from 'Aug' to 'Dec'? Reply with exactly one word: increase or decrease.",
+    "answer": "increase",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-043-q4",
+    "type": "average",
+    "question": "What is the average value of 'Expenses' across all 6 categories shown? Reply with the number only.",
+    "answer": 80.93,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

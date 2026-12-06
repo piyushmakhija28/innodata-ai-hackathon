@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "chart-019-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Signups' for 'Jan'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 88.3,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": ""
+  },
+  {
+    "qid": "chart-019-q2",
+    "type": "max_series",
+    "question": "In 'Jan', which series has the highest value? Reply with the series name only.",
+    "answer": "Orders",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-019-q4",
+    "type": "average",
+    "question": "What is the average value of 'Signups' across all 4 categories shown? Reply with the number only.",
+    "answer": 92.62,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "qid": "chart-022-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Profit' for 'Jun'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 367.5,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "M$"
+  },
+  {
+    "qid": "chart-022-q2",
+    "type": "max_series",
+    "question": "In 'Jun', which series has the highest value? Reply with the series name only.",
+    "answer": "Budget",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-022-q4",
+    "type": "average",
+    "question": "What is the average value of 'Profit' across all 6 categories shown? Reply with the number only.",
+    "answer": 428.83,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

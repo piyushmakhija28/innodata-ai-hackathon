@@ -1,0 +1,1044 @@
+{
+  "benchmark": "chart-understanding",
+  "application": "Chart reading for AI assistants/analyst agents on business dashboards. Ground truth is derived from the data table used to render each image and is verified by verify.py, independent of any evaluated model.",
+  "seed": 20260307,
+  "n_tasks": 60,
+  "n_questions": 249,
+  "question_types": {
+    "read_value": 60,
+    "max_series": 47,
+    "compare_trend": 50,
+    "average": 60,
+    "count_above": 32
+  },
+  "series_names": [
+    "Budget",
+    "Churn",
+    "Expenses",
+    "Latency",
+    "Orders",
+    "Profit",
+    "Revenue",
+    "Signups",
+    "Uptime",
+    "Visitors"
+  ],
+  "tasks": [
+    {
+      "task_id": "chart-001",
+      "image": "images/chart-001.png",
+      "chart_kind": "line",
+      "categories": [
+        "Jul",
+        "Feb",
+        "Oct",
+        "Aug",
+        "Mar"
+      ],
+      "series": [
+        "Budget",
+        "Churn",
+        "Profit"
+      ],
+      "unit": "M$"
+    },
+    {
+      "task_id": "chart-002",
+      "image": "images/chart-002.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Feb",
+        "Jun",
+        "Sep",
+        "Oct"
+      ],
+      "series": [
+        "Budget",
+        "Uptime"
+      ],
+      "unit": "k units"
+    },
+    {
+      "task_id": "chart-003",
+      "image": "images/chart-003.png",
+      "chart_kind": "line",
+      "categories": [
+        "Nov",
+        "Sep",
+        "Feb",
+        "Mar",
+        "Aug"
+      ],
+      "series": [
+        "Budget",
+        "Signups",
+        "Churn"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-004",
+      "image": "images/chart-004.png",
+      "chart_kind": "line",
+      "categories": [
+        "Jun",
+        "Mar",
+        "Oct",
+        "Feb",
+        "Aug"
+      ],
+      "series": [
+        "Profit"
+      ],
+      "unit": ""
+    },
+    {
+      "task_id": "chart-005",
+      "image": "images/chart-005.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Jan",
+        "Jun",
+        "Jul",
+        "Apr",
+        "Nov",
+        "Feb"
+      ],
+      "series": [
+        "Signups",
+        "Uptime"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-006",
+      "image": "images/chart-006.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Apr",
+        "Sep",
+        "Nov",
+        "Mar",
+        "Aug",
+        "May"
+      ],
+      "series": [
+        "Orders"
+      ],
+      "unit": "M$"
+    },
+    {
+      "task_id": "chart-007",
+      "image": "images/chart-007.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Feb",
+        "Oct",
+        "Mar",
+        "Jan",
+        "Apr",
+        "Aug"
+      ],
+      "series": [
+        "Uptime",
+        "Churn",
+        "Expenses"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-008",
+      "image": "images/chart-008.png",
+      "chart_kind": "line",
+      "categories": [
+        "Dec",
+        "Aug",
+        "Jul",
+        "Feb"
+      ],
+      "series": [
+        "Revenue"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-009",
+      "image": "images/chart-009.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Jul",
+        "Feb",
+        "May",
+        "Oct",
+        "Nov",
+        "Mar"
+      ],
+      "series": [
+        "Budget"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-010",
+      "image": "images/chart-010.png",
+      "chart_kind": "bar",
+      "categories": [
+        "May",
+        "Aug",
+        "Feb",
+        "Nov"
+      ],
+      "series": [
+        "Latency",
+        "Revenue"
+      ],
+      "unit": ""
+    },
+    {
+      "task_id": "chart-011",
+      "image": "images/chart-011.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Oct",
+        "May",
+        "Feb",
+        "Jun"
+      ],
+      "series": [
+        "Orders"
+      ],
+      "unit": ""
+    },
+    {
+      "task_id": "chart-012",
+      "image": "images/chart-012.png",
+      "chart_kind": "line",
+      "categories": [
+        "Aug",
+        "Jul",
+        "Jan",
+        "Mar"
+      ],
+      "series": [
+        "Visitors",
+        "Profit"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-013",
+      "image": "images/chart-013.png",
+      "chart_kind": "line",
+      "categories": [
+        "Nov",
+        "Oct",
+        "Sep",
+        "Aug"
+      ],
+      "series": [
+        "Profit",
+        "Revenue"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-014",
+      "image": "images/chart-014.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Mar",
+        "Jun",
+        "Jan",
+        "Nov",
+        "Oct",
+        "Jul"
+      ],
+      "series": [
+        "Churn",
+        "Latency"
+      ],
+      "unit": "units"
+    },
+    {
+      "task_id": "chart-015",
+      "image": "images/chart-015.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Sep",
+        "Dec",
+        "Jul",
+        "Jun",
+        "Nov"
+      ],
+      "series": [
+        "Expenses",
+        "Latency"
+      ],
+      "unit": ""
+    },
+    {
+      "task_id": "chart-016",
+      "image": "images/chart-016.png",
+      "chart_kind": "bar",
+      "categories": [
+        "May",
+        "Oct",
+        "Aug",
+        "Apr",
+        "Jun",
+        "Mar"
+      ],
+      "series": [
+        "Expenses",
+        "Orders"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-017",
+      "image": "images/chart-017.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Jun",
+        "Dec",
+        "May",
+        "Aug",
+        "Mar"
+      ],
+      "series": [
+        "Profit",
+        "Churn",
+        "Latency"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-018",
+      "image": "images/chart-018.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Feb",
+        "Jan",
+        "Sep",
+        "Apr",
+        "Jul",
+        "Oct"
+      ],
+      "series": [
+        "Budget"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-019",
+      "image": "images/chart-019.png",
+      "chart_kind": "line",
+      "categories": [
+        "Aug",
+        "Jun",
+        "Jan",
+        "Oct"
+      ],
+      "series": [
+        "Signups",
+        "Orders",
+        "Latency"
+      ],
+      "unit": ""
+    },
+    {
+      "task_id": "chart-020",
+      "image": "images/chart-020.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Aug",
+        "Oct",
+        "Apr",
+        "Mar",
+        "Sep"
+      ],
+      "series": [
+        "Budget",
+        "Churn"
+      ],
+      "unit": ""
+    },
+    {
+      "task_id": "chart-021",
+      "image": "images/chart-021.png",
+      "chart_kind": "bar",
+      "categories": [
+        "May",
+        "Dec",
+        "Jun",
+        "Apr"
+      ],
+      "series": [
+        "Churn",
+        "Visitors"
+      ],
+      "unit": "units"
+    },
+    {
+      "task_id": "chart-022",
+      "image": "images/chart-022.png",
+      "chart_kind": "line",
+      "categories": [
+        "May",
+        "Oct",
+        "Aug",
+        "Jun",
+        "Apr",
+        "Nov"
+      ],
+      "series": [
+        "Profit",
+        "Budget"
+      ],
+      "unit": "M$"
+    },
+    {
+      "task_id": "chart-023",
+      "image": "images/chart-023.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Jan",
+        "Aug",
+        "Mar",
+        "Dec"
+      ],
+      "series": [
+        "Orders",
+        "Latency",
+        "Profit"
+      ],
+      "unit": "k units"
+    },
+    {
+      "task_id": "chart-024",
+      "image": "images/chart-024.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Sep",
+        "Jul",
+        "Aug",
+        "Nov"
+      ],
+      "series": [
+        "Profit",
+        "Churn"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-025",
+      "image": "images/chart-025.png",
+      "chart_kind": "line",
+      "categories": [
+        "Apr",
+        "Jun",
+        "Aug",
+        "Dec",
+        "Jul",
+        "Feb"
+      ],
+      "series": [
+        "Orders"
+      ],
+      "unit": ""
+    },
+    {
+      "task_id": "chart-026",
+      "image": "images/chart-026.png",
+      "chart_kind": "bar",
+      "categories": [
+        "May",
+        "Sep",
+        "Feb",
+        "Oct",
+        "Jan",
+        "Apr"
+      ],
+      "series": [
+        "Expenses",
+        "Churn"
+      ],
+      "unit": "M$"
+    },
+    {
+      "task_id": "chart-027",
+      "image": "images/chart-027.png",
+      "chart_kind": "line",
+      "categories": [
+        "Jun",
+        "Feb",
+        "Jul",
+        "Apr"
+      ],
+      "series": [
+        "Profit",
+        "Churn",
+        "Visitors"
+      ],
+      "unit": "M$"
+    },
+    {
+      "task_id": "chart-028",
+      "image": "images/chart-028.png",
+      "chart_kind": "line",
+      "categories": [
+        "Mar",
+        "Oct",
+        "Dec",
+        "Sep"
+      ],
+      "series": [
+        "Signups",
+        "Revenue"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-029",
+      "image": "images/chart-029.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Jun",
+        "Sep",
+        "Nov",
+        "Apr"
+      ],
+      "series": [
+        "Revenue",
+        "Expenses"
+      ],
+      "unit": ""
+    },
+    {
+      "task_id": "chart-030",
+      "image": "images/chart-030.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Feb",
+        "Apr",
+        "Aug",
+        "Jan",
+        "Jun"
+      ],
+      "series": [
+        "Signups"
+      ],
+      "unit": "units"
+    },
+    {
+      "task_id": "chart-031",
+      "image": "images/chart-031.png",
+      "chart_kind": "line",
+      "categories": [
+        "Oct",
+        "Nov",
+        "Aug",
+        "Mar"
+      ],
+      "series": [
+        "Budget",
+        "Latency"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-032",
+      "image": "images/chart-032.png",
+      "chart_kind": "line",
+      "categories": [
+        "Nov",
+        "Apr",
+        "Jan",
+        "Jul",
+        "Mar"
+      ],
+      "series": [
+        "Uptime",
+        "Profit"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-033",
+      "image": "images/chart-033.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Oct",
+        "Jun",
+        "Mar",
+        "Nov"
+      ],
+      "series": [
+        "Profit",
+        "Signups"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-034",
+      "image": "images/chart-034.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Apr",
+        "Oct",
+        "Mar",
+        "Jun",
+        "Dec",
+        "Jan"
+      ],
+      "series": [
+        "Latency",
+        "Expenses",
+        "Uptime"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-035",
+      "image": "images/chart-035.png",
+      "chart_kind": "line",
+      "categories": [
+        "Mar",
+        "Nov",
+        "Aug",
+        "May"
+      ],
+      "series": [
+        "Expenses",
+        "Latency"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-036",
+      "image": "images/chart-036.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Jun",
+        "May",
+        "Feb",
+        "Sep",
+        "Jan"
+      ],
+      "series": [
+        "Churn"
+      ],
+      "unit": "units"
+    },
+    {
+      "task_id": "chart-037",
+      "image": "images/chart-037.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Mar",
+        "Apr",
+        "Jun",
+        "Oct",
+        "Feb"
+      ],
+      "series": [
+        "Signups",
+        "Uptime"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-038",
+      "image": "images/chart-038.png",
+      "chart_kind": "line",
+      "categories": [
+        "Aug",
+        "Feb",
+        "Nov",
+        "Sep",
+        "Jul",
+        "Mar"
+      ],
+      "series": [
+        "Signups",
+        "Budget"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-039",
+      "image": "images/chart-039.png",
+      "chart_kind": "line",
+      "categories": [
+        "Jun",
+        "Jan",
+        "Nov",
+        "Dec",
+        "Apr"
+      ],
+      "series": [
+        "Revenue",
+        "Visitors",
+        "Budget"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-040",
+      "image": "images/chart-040.png",
+      "chart_kind": "line",
+      "categories": [
+        "Apr",
+        "Aug",
+        "May",
+        "Nov"
+      ],
+      "series": [
+        "Profit"
+      ],
+      "unit": "k units"
+    },
+    {
+      "task_id": "chart-041",
+      "image": "images/chart-041.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Mar",
+        "Jul",
+        "Feb",
+        "Jun",
+        "Aug",
+        "Dec"
+      ],
+      "series": [
+        "Expenses",
+        "Budget"
+      ],
+      "unit": "M$"
+    },
+    {
+      "task_id": "chart-042",
+      "image": "images/chart-042.png",
+      "chart_kind": "bar",
+      "categories": [
+        "May",
+        "Jan",
+        "Mar",
+        "Apr",
+        "Dec"
+      ],
+      "series": [
+        "Churn",
+        "Orders",
+        "Visitors"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-043",
+      "image": "images/chart-043.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Aug",
+        "Oct",
+        "Mar",
+        "Dec",
+        "May",
+        "Nov"
+      ],
+      "series": [
+        "Expenses",
+        "Orders",
+        "Budget"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-044",
+      "image": "images/chart-044.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Aug",
+        "Feb",
+        "Sep",
+        "Apr",
+        "Jan"
+      ],
+      "series": [
+        "Latency",
+        "Orders",
+        "Visitors"
+      ],
+      "unit": "k units"
+    },
+    {
+      "task_id": "chart-045",
+      "image": "images/chart-045.png",
+      "chart_kind": "line",
+      "categories": [
+        "Apr",
+        "Feb",
+        "Jan",
+        "May"
+      ],
+      "series": [
+        "Signups"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-046",
+      "image": "images/chart-046.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Sep",
+        "Oct",
+        "Jan",
+        "Jun"
+      ],
+      "series": [
+        "Uptime",
+        "Expenses",
+        "Revenue"
+      ],
+      "unit": "units"
+    },
+    {
+      "task_id": "chart-047",
+      "image": "images/chart-047.png",
+      "chart_kind": "bar",
+      "categories": [
+        "May",
+        "Jun",
+        "Oct",
+        "Feb"
+      ],
+      "series": [
+        "Expenses",
+        "Revenue"
+      ],
+      "unit": "units"
+    },
+    {
+      "task_id": "chart-048",
+      "image": "images/chart-048.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Jul",
+        "Jan",
+        "Mar",
+        "Feb",
+        "Nov"
+      ],
+      "series": [
+        "Signups",
+        "Profit",
+        "Latency"
+      ],
+      "unit": "M$"
+    },
+    {
+      "task_id": "chart-049",
+      "image": "images/chart-049.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Sep",
+        "Feb",
+        "Oct",
+        "Jun",
+        "Apr",
+        "Jan"
+      ],
+      "series": [
+        "Budget",
+        "Orders",
+        "Profit"
+      ],
+      "unit": "k units"
+    },
+    {
+      "task_id": "chart-050",
+      "image": "images/chart-050.png",
+      "chart_kind": "line",
+      "categories": [
+        "Dec",
+        "Aug",
+        "Apr",
+        "Feb",
+        "Oct",
+        "Jan"
+      ],
+      "series": [
+        "Latency"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-051",
+      "image": "images/chart-051.png",
+      "chart_kind": "line",
+      "categories": [
+        "May",
+        "Aug",
+        "Dec",
+        "Nov",
+        "Sep",
+        "Oct"
+      ],
+      "series": [
+        "Visitors",
+        "Signups"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-052",
+      "image": "images/chart-052.png",
+      "chart_kind": "line",
+      "categories": [
+        "Aug",
+        "Dec",
+        "Apr",
+        "May"
+      ],
+      "series": [
+        "Latency",
+        "Orders",
+        "Signups"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-053",
+      "image": "images/chart-053.png",
+      "chart_kind": "line",
+      "categories": [
+        "May",
+        "Nov",
+        "Apr",
+        "Mar"
+      ],
+      "series": [
+        "Orders",
+        "Visitors"
+      ],
+      "unit": "units"
+    },
+    {
+      "task_id": "chart-054",
+      "image": "images/chart-054.png",
+      "chart_kind": "line",
+      "categories": [
+        "Oct",
+        "Feb",
+        "Jul",
+        "Aug",
+        "Nov",
+        "Dec"
+      ],
+      "series": [
+        "Revenue",
+        "Latency"
+      ],
+      "unit": "units"
+    },
+    {
+      "task_id": "chart-055",
+      "image": "images/chart-055.png",
+      "chart_kind": "line",
+      "categories": [
+        "May",
+        "Jun",
+        "Feb",
+        "Jul"
+      ],
+      "series": [
+        "Visitors",
+        "Signups"
+      ],
+      "unit": "$"
+    },
+    {
+      "task_id": "chart-056",
+      "image": "images/chart-056.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Oct",
+        "Mar",
+        "May",
+        "Apr"
+      ],
+      "series": [
+        "Profit",
+        "Budget",
+        "Latency"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-057",
+      "image": "images/chart-057.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Dec",
+        "Jul",
+        "Nov",
+        "Feb"
+      ],
+      "series": [
+        "Orders"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-058",
+      "image": "images/chart-058.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Sep",
+        "Dec",
+        "Mar",
+        "Jan",
+        "Apr"
+      ],
+      "series": [
+        "Uptime",
+        "Budget"
+      ],
+      "unit": "M$"
+    },
+    {
+      "task_id": "chart-059",
+      "image": "images/chart-059.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Aug",
+        "Oct",
+        "Dec",
+        "Nov",
+        "Mar"
+      ],
+      "series": [
+        "Uptime",
+        "Churn"
+      ],
+      "unit": "k$"
+    },
+    {
+      "task_id": "chart-060",
+      "image": "images/chart-060.png",
+      "chart_kind": "bar",
+      "categories": [
+        "Nov",
+        "Jun",
+        "Aug",
+        "Apr"
+      ],
+      "series": [
+        "Latency",
+        "Uptime"
+      ],
+      "unit": "M$"
+    }
+  ]
+}

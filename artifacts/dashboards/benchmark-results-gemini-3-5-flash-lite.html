@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Benchmark Results — gemini-3.5-flash-lite</title>
+<style>
+  body { font-family: 'Segoe UI', system-ui, sans-serif; margin: 0; background: #0f1420; color: #e8ecf4; }
+  header { padding: 28px 40px; background: linear-gradient(135deg, #16213e, #1a2a52); border-bottom: 1px solid #2a3a5c; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  .sub { color: #9db0d0; font-size: 14px; }
+  .big { display: flex; gap: 16px; padding: 24px 40px; flex-wrap: wrap; }
+  .kpi { background: #182338; border: 1px solid #2a3a5c; border-radius: 12px; padding: 18px 26px; min-width: 170px; }
+  .kpi .n { font-size: 34px; font-weight: 800; color: #7cc4ff; }
+  .kpi .l { font-size: 12.5px; color: #9db0d0; margin-top: 4px; }
+  section { padding: 6px 40px 30px; }
+  h2 { font-size: 18px; color: #cfe0ff; margin: 16px 0 14px; border-left: 4px solid #7cc4ff; padding-left: 10px; }
+  .bars { max-width: 860px; }
+  .row { display: flex; align-items: center; gap: 12px; margin: 10px 0; }
+  .lbl { width: 150px; font-size: 13.5px; color: #cfe0ff; text-align: right; }
+  .track { flex: 1; background: #182338; border-radius: 8px; height: 30px; position: relative; overflow: hidden; }
+  .fill { height: 100%; border-radius: 8px; display: flex; align-items: center; }
+  .val { position: absolute; right: 10px; top: 5px; font-size: 12.5px; font-weight: 700; }
+  .floor { position: absolute; top: 0; bottom: 0; border-left: 2px dashed #ff7d7d; }
+  .legend { font-size: 12px; color: #9db0d0; margin: 8px 0 0 162px; }
+  .fstyle { color: #ffd27d; }
+  table { width: 100%; max-width: 960px; border-collapse: collapse; font-size: 13px; background: #182338; border-radius: 10px; overflow: hidden; }
+  th, td { padding: 8px 12px; border-bottom: 1px solid #24345a; text-align: left; }
+  th { background: #1e2c4c; color: #cfe0ff; }
+  .note { font-size: 13.5px; color: #9db0d0; background: #182338; border: 1px solid #2a3a5c; padding: 14px 18px; border-radius: 10px; max-width: 900px; line-height: 1.55; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📈 Chart-Understanding Benchmark — Model Results</h1>
+  <div class="sub">gemini-3.5-flash-lite · 249/249 questions · 0 API errors · temperature 0 · free tier</div>
+</header>
+
+<div class="big">
+  <div class="kpi"><div class="n">94.4%</div><div class="l">overall accuracy (16.3% chance floor)</div></div>
+  <div class="kpi"><div class="n">235/249</div><div class="l">questions answered correctly</div></div>
+  <div class="kpi"><div class="n">60 / 47</div><div class="l">read_value &amp; max_series — both 100%</div></div>
+  <div class="kpi"><div class="n">78%</div><div class="l">weakest: count_above</div></div>
+</div>
+
+<section>
+  <h2>Accuracy by capability</h2>
+  <div class="bars">
+    <div class="row"><div class="lbl">read_value</div><div class="track"><div class="fill" style="width:100%;background:#2f9e6e"></div><div class="val">100% (60/60)</div></div></div>
+    <div class="row"><div class="lbl">max_series</div><div class="track"><div class="fill" style="width:100%;background:#2f9e6e"></div><div class="val">100% (47/47)</div></div></div>
+    <div class="row"><div class="lbl">average</div><div class="track"><div class="fill" style="width:95%;background:#59b04f"></div><div class="val">95% (57/60)</div></div></div>
+    <div class="row"><div class="lbl">compare_trend</div><div class="track"><div class="fill" style="width:92%;background:#c9a227"></div><div class="val">92% (46/50)</div></div></div>
+    <div class="row"><div class="lbl">count_above</div><div class="track"><div class="fill" style="width:78.1%;background:#d97d3a"></div><div class="val">78% (25/32)</div></div></div>
+    <div class="legend">red dashed line = random-guess floor per type &nbsp;·&nbsp; scale 0–100%</div>
+  </div>
+</section>
+
+<section>
+  <h2>Failure taxonomy (14 failures — the research insight)</h2>
+  <table>
+    <tr><th>Pattern</th><th>Examples</th><th>Interpretation</th></tr>
+    <tr><td><b>Multi-item counting near threshold</b> (7 of 32 count_above wrong)</td><td>expected 4 → said 3 · expected 5 → said 4 · expected 1 → said 2</td><td>Off-by-one enumeration across many bars against a printed threshold — models read single values well but degrade on systematic counting</td></tr>
+    <tr><td><b>Trend direction flips</b> (4 of 50 compare_trend wrong)</td><td>all four: expected <b>increase</b>, answered <b>decrease</b></td><td>Line charts with small-magnitude (5–10%) noisy changes invert direction judgement</td></tr>
+    <tr><td><b>Strict-format violations</b> (3 fails)</td><td>answer buried in prose: "To find the number of categories where…"</td><td>Strict machine-readable extraction penalizes verbosity — a real deployment failure mode for agents</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Why these numbers are trustworthy</h2>
+  <div class="note">
+    Ground truth was derived from the seeded data table <b>before</b> any model ran, and independently re-verified (<code>verify.py</code>, 0 mismatches). Scoring is deterministic (numeric ±2–5% tolerance, exact match otherwise) and unit-sanity-checked. The model never saw the answers; failures above are genuine visual/behavioural errors, not benchmark noise.
+  </div>
+</section>
+</body>
+</html>

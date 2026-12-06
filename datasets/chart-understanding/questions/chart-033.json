@@ -1,0 +1,41 @@
+[
+  {
+    "qid": "chart-033-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Profit' for 'Nov'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 3066.1,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "$"
+  },
+  {
+    "qid": "chart-033-q2",
+    "type": "max_series",
+    "question": "In 'Nov', which series has the highest value? Reply with the series name only.",
+    "answer": "Profit",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-033-q3",
+    "type": "compare_trend",
+    "question": "Did 'Profit' increase or decrease from 'Nov' to 'Mar'? Reply with exactly one word: increase or decrease.",
+    "answer": "decrease",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-033-q4",
+    "type": "average",
+    "question": "What is the average value of 'Profit' across all 4 categories shown? Reply with the number only.",
+    "answer": 2472.65,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

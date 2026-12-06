@@ -1,0 +1,41 @@
+[
+  {
+    "qid": "chart-023-q1",
+    "type": "read_value",
+    "question": "According to the chart, what was the value of 'Orders' for 'Mar'? Reply with the number only, rounded to at most 1 decimal place.",
+    "answer": 59.6,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 2
+    },
+    "unit": "k units"
+  },
+  {
+    "qid": "chart-023-q2",
+    "type": "max_series",
+    "question": "In 'Mar', which series has the highest value? Reply with the series name only.",
+    "answer": "Latency",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-023-q3",
+    "type": "compare_trend",
+    "question": "Did 'Orders' increase or decrease from 'Mar' to 'Dec'? Reply with exactly one word: increase or decrease.",
+    "answer": "decrease",
+    "check": {
+      "kind": "exact_choice"
+    }
+  },
+  {
+    "qid": "chart-023-q4",
+    "type": "average",
+    "question": "What is the average value of 'Orders' across all 4 categories shown? Reply with the number only.",
+    "answer": 60.7,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

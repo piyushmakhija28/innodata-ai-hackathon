@@ -1,0 +1,22 @@
+[
+  {
+    "qid": "chartx-007-q1",
+    "type": "segment_value",
+    "question": "In the stacked bar chart, what is the value of the 'Partners' segment (the one starting from the bottom) for 'May'? Reply with the number only.",
+    "answer": 56.3,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 8
+    }
+  },
+  {
+    "qid": "chartx-007-q2",
+    "type": "stack_total",
+    "question": "What is the TOTAL value of the stacked bar for 'May' (top of the stack)? Reply with the number only.",
+    "answer": 130.2,
+    "check": {
+      "kind": "numeric",
+      "tolerance_pct": 5
+    }
+  }
+]

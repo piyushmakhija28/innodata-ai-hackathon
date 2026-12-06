@@ -1,0 +1,171 @@
+{
+  "summary": {
+    "model": "gemini-3.5-flash",
+    "n_questions": 20,
+    "overall_accuracy": 1.0,
+    "by_type": {
+      "read_value": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "max_series": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "compare_trend": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "average": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "count_above": {
+        "n": 4,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "records": [
+    {
+      "qid": "chart-002-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 286.8,
+      "raw": "286"
+    },
+    {
+      "qid": "chart-002-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-002-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-002-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 231.9,
+      "raw": "231.5"
+    },
+    {
+      "qid": "chart-002-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 2,
+      "raw": "2"
+    },
+    {
+      "qid": "chart-005-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 566.6,
+      "raw": "567"
+    },
+    {
+      "qid": "chart-005-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Signups",
+      "raw": "Signups"
+    },
+    {
+      "qid": "chart-005-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "increase",
+      "raw": "increase"
+    },
+    {
+      "qid": "chart-005-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 599.3,
+      "raw": "598"
+    },
+    {
+      "qid": "chart-005-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 5,
+      "raw": "5"
+    },
+    {
+      "qid": "chart-007-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 163.4,
+      "raw": "163"
+    },
+    {
+      "qid": "chart-007-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Uptime",
+      "raw": "Uptime"
+    },
+    {
+      "qid": "chart-007-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-007-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 137.93,
+      "raw": "137.5"
+    },
+    {
+      "qid": "chart-007-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    },
+    {
+      "qid": "chart-012-q1",
+      "type": "read_value",
+      "correct": true,
+      "expected": 631.4,
+      "raw": "633"
+    },
+    {
+      "qid": "chart-012-q2",
+      "type": "max_series",
+      "correct": true,
+      "expected": "Profit",
+      "raw": "Profit"
+    },
+    {
+      "qid": "chart-012-q3",
+      "type": "compare_trend",
+      "correct": true,
+      "expected": "decrease",
+      "raw": "decrease"
+    },
+    {
+      "qid": "chart-012-q4",
+      "type": "average",
+      "correct": true,
+      "expected": 625.52,
+      "raw": "626.25"
+    },
+    {
+      "qid": "chart-012-q5",
+      "type": "count_above",
+      "correct": true,
+      "expected": 1,
+      "raw": "1"
+    }
+  ]
+}
