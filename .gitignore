@@ -14,3 +14,4 @@ __pycache__/
 
 # Cloned baseline repo (re-clonable from GitHub; task packages bundle their own snapshots)
 repos/
+*.bak
