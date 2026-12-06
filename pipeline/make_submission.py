@@ -27,7 +27,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-INCLUDE = ["README.md", "docs", "tasks", "pipeline", "datasets"]
+INCLUDE = ["README.md", "docs", "tasks", "pipeline", "datasets",
+           "Detailed Report — Innodata AI Hackathon Submission.docx",
+           "Automated Evaluation Task Generation.pptx"]
 
 
 def main() -> int:

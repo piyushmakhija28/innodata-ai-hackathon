@@ -88,6 +88,10 @@ harbor run -p tasks/<task-id> -a oracle -e docker --yes   # expect reward 1
 (`docs/evidence/harbor-trials.json`, with sample verifier logs in
 `docs/evidence/sample-verifier-log-*.log`).
 
+Beyond the curated regression subset, the **entire upstream click test
+suite** was executed with the reference implementation applied:
+**628 passed, 0 failures** (`docs/evidence/full-suite-regression.txt`).
+
 Additionally, every `task.toml` validates against the **official Harbor
 v0.25.0 JSON Schema** (`harbor task schema`, schema_version 1.4) — 5/5
 SCHEMA-VALID, checked programmatically with `jsonschema`.
