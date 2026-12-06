@@ -194,11 +194,26 @@ def main() -> int:
         shutil.rmtree(frames_dir)
     frames_dir.mkdir()
     fps = 2
+    total = sum(sec for sec, _ in SCENES)
+    elapsed = 0.0
     n = 0
-    for sec, img in SCENES:
-        for _ in range(int(sec * fps)):
-            img.save(frames_dir / f"f{n:04d}.png")
+    for si, (sec, img) in enumerate(SCENES):
+        k = int(sec * fps)
+        for j in range(k):
+            fr = img.copy()
+            # fade-in on the first two frames of each scene
+            if j < 2:
+                alpha = 0.35 + 0.325 * j  # 0.35 -> 0.675 -> 1.0
+                black = Image.new("RGB", fr.size, (0, 0, 0))
+                fr = Image.blend(black, fr, alpha)
+            d = ImageDraw.Draw(fr)
+            # progress bar
+            d.rectangle((0, H - 12, W, H), fill=(30, 40, 64))
+            done = int(W * (elapsed + j / fps) / total)
+            d.rectangle((0, H - 12, done, H), fill=ACCENT)
+            fr.save(frames_dir / f"f{n:04d}.png")
             n += 1
+        elapsed += sec
     out = OUT_DIR / "innodata-demo.mp4"
     subprocess.run(
         ["ffmpeg", "-y", "-framerate", str(fps), "-i", str(frames_dir / "f%04d.png"),
